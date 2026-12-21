@@ -1,0 +1,274 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Collection item discriminator
+    </title>
+
+    <script>
+var file_name="__CollectionItemDiscriminator.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="collection_item_discriminator31"></a>Collection item discriminator
+    </h2>
+ 
+
+    <p class="MsoNormal">
+A collection item discriminator gives you ability to define a
+destination collection element at runtime when you map source object
+into collection or array. For example, your target collection contains
+list of policies but you don&#146;t know which collection element
+represents required policy. In this case you can use the following field
+mapping
+definition:
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" valign="top" width="453">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+<b>field</b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="216">
+ 
+
+            <p class="MsoNormal">
+<b>fieldBDiscriminator</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b> A</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="216">
+ 
+
+            <p class="MsoNormal">
+<b>Field B Collection Item Discriminator</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+array
+            </p>
+ 
+          </td> 
+          <td valign="top" width="55">
+ 
+
+            <p class="MsoNormal">
+list
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="216">
+ 
+
+            <p class="MsoNormal">
+discriminator
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">22</span><span class="SubtleEmphasis">. Collection item discriminator usage example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+When mapping processor starts to map collection into collection it will
+use the following
+steps:
+    </p>
+ 
+
+    <p class="ListParagraph">
+get source object or next element from source collection;
+    </p>
+ 
+
+    <p class="ListParagraph">
+get target element from destination collection (if collection item
+discriminator is provided it will be used to get target
+element);
+    </p>
+ 
+
+    <p class="ListParagraph">
+if target element is not found (for example discriminator is not defined
+or discriminator returned
+<span class="Style1Char">null</span> value) create a new one and add it to the end of destination
+collection;
+
+    </p>
+ 
+
+    <p class="ListParagraph">
+map source element into target element.
+    </p>
+ 
+
+    <p class="MsoNormal">
+A discriminator can be defined as an OpenL method or as a static java
+method. For
+example:
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="346">
+ 
+
+            <p align="center" class="MsoNormal">
+Method Object discriminator(Object src, List dest)
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="346">
+ 
+
+            <p align="left" class="MsoNormal">
+<br /> // target element resolving goes here &#133;<br /> <br /> <b>return</b>null;
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">23</span><span class="SubtleEmphasis">. Collection item discriminator method example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+If destination field type is an array of primitives mapping processor
+always will add mapped element as a new one to the end of
+array.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

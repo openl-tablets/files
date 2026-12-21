@@ -1,0 +1,726 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Column Match Table
+    </title>
+
+    <script>
+var file_name="__ColumnMatchTable.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="column_match_table74"></a><a name="_Column_Match_Table_1"></a>Column Match Table
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+A <b>column match</b> table has an attached algorithm. The algorithm denotes the table
+content and how the return value is calculated. Usually this type of
+table is referred to as a
+<b>Decision Tree.</b>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The format of the column match table header is as follows:
+    </p>
+ 
+
+    <p class="codelines">
+ColumnMatch &lt;ALGORITHM&gt; ReturnType nameOfTableOrMethod(ARGUMENTS)
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following table describes the spreadsheet table header syntax:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Column match table header syntax
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="168">
+ 
+
+            <p>
+Element
+            </p>
+ 
+          </th> 
+          <th valign="top" width="504">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+ColumnMatch
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+Reserved word that defines the type of the table.<i></i>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+ALGORITHM
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+Name of the algorithm. This value is optional.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+ReturnType
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+Type of the return value.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+nameOfTableOrMethod
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+Java valid name of the table or method as for any executable table,
+exposing this table in an
+OpenL Tablets wrapper.<i></i>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+ARGUMENTS
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+Input arguments as for any executable table.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <p class="MsoBodyText">
+The following predefined algorithms are available:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Predefined algorithms
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="168">
+ 
+
+            <p>
+Element
+            </p>
+ 
+          </th> 
+          <th valign="top" width="504">
+ 
+
+            <p>
+Reference
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+MATCH
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+<a href="__ColumnMatchTable.html#_MATCH_Algorithm">MATCH Algorithm</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+SCORE
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+<a href="__ColumnMatchTable.html#_SCORE_Algorithm">SCORE Algorithm</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="168">
+ 
+
+          <p class="Tabletext">
+WEIGHTED
+          </p>
+ 
+        </td> 
+        <td valign="top" width="504">
+ 
+
+          <p class="Tabletext">
+<a href="__ColumnMatchTable.html#_WEIGHTED_Algorithm">WEIGHTED Algorithm</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <p class="MsoBodyText">
+Each algorithm has the following mandatory columns:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="673">
+ 
+
+            <p>
+Algorithm mandatory columns
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="84">
+ 
+
+            <p>
+Column
+            </p>
+ 
+          </th> 
+          <th valign="top" width="589">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+Names
+          </p>
+ 
+        </td> 
+        <td valign="top" width="589">
+ 
+
+          <p class="Tabletext">
+Names refer to the table or method arguments and bind an argument to a
+particular row. The same argument can be referred in multiple
+rows.
+          </p>
+ 
+
+          <p class="Tabletext">
+Arguments are referenced by their short names. For example, if an
+argument in a table is a Java Bean with the
+<b>some</b> property, it is enough to specify <b>some</b> in the names column.<i></i>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+Operations
+          </p>
+ 
+        </td> 
+        <td valign="top" width="589">
+ 
+
+          <p class="Tabletext">
+The <b>operations</b> column defines how to match or check arguments to values in a table.
+The following operations are
+available:
+          </p>
+ 
+
+          <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="575">
+ 
+            <thead>
+ 
+              <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+                <th valign="top" width="83">
+ 
+
+                  <p>
+Operation
+                  </p>
+ 
+                </th> 
+                <th valign="top" width="156">
+ 
+
+                  <p>
+Checks for
+                  </p>
+ 
+                </th> 
+                <th valign="top" width="336">
+ 
+
+                  <p>
+Description
+                  </p>
+ 
+                </th> 
+              </tr> 
+            </thead> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="83">
+ 
+
+                <p class="Tabletext">
+match
+                </p>
+ 
+              </td> 
+              <td valign="top" width="156">
+ 
+
+                <p class="Tabletext">
+equality or belonging to a range
+                </p>
+ 
+              </td> 
+              <td valign="top" width="336">
+ 
+
+                <p class="Tabletext">
+The argument value must be equal to or within a range of check values.
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="83">
+ 
+
+                <p class="Tabletext">
+min
+                </p>
+ 
+              </td> 
+              <td valign="top" width="156">
+ 
+
+                <p class="Tabletext">
+minimally required value
+                </p>
+ 
+              </td> 
+              <td valign="top" width="336">
+ 
+
+                <p class="Tabletext">
+The argument must not be less than the check value.
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="83">
+ 
+
+                <p class="Tabletext">
+max
+                </p>
+ 
+              </td> 
+              <td valign="top" width="156">
+ 
+
+                <p class="Tabletext">
+maximally allowed value
+                </p>
+ 
+              </td> 
+              <td valign="top" width="336">
+ 
+
+                <p class="Tabletext">
+The argument must not be greater than the check value.
+                </p>
+ 
+              </td> 
+            </tr> 
+          </table>
+ 
+
+          <p class="Tabletext">
+The <b>min</b> and <b>max</b> operations work with numeric and date types only.
+          </p>
+ 
+
+          <p class="Tabletext">
+The <b>min</b> and <b>max</b> operations can be replaced with the <b>match</b> operation and ranges. This approach adds more flexibility because it
+enables the checking of all cases within one
+row.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+Values
+          </p>
+ 
+        </td> 
+        <td valign="top" width="589">
+ 
+
+          <p class="Tabletext">
+The <b>values </b>column typically has multiple sub columns containing table values.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <h4>
+<a name="match_algorithm75"></a><a name="_MATCH_Algorithm"></a>MATCH Algorithm
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The <b>MATCH</b> algorithm enables the user in mapping a set of conditions to a single
+return
+value.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Besides the mandatory columns, which are names, operations, and values,
+the
+<b>MATCH</b> table expects that the first data row contains <b>Return Values</b>, one of which is returned as a result of the ColumnMatch table
+execution.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image056.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 34: An example of the MATCH algorithm table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The MATCH algorithm works up to down and left to right. It takes an
+argument from the upper row and matches it against check values from
+left to right. If they match, the algorithm returns the corresponding
+return value, which is the one in the same column as the check value. If
+values do not match, the algorithm switches to the next row. If no match
+is found in the whole table, the
+<b>null</b> object is returned.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+If the return type is primitive, such as <b>int,</b> <b>double, </b>or <b>Boolean,</b> a run-time exception is thrown.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The MATCH algorithm supports <b>AND</b> conditions. In this case, it checks whether all arguments from a group
+match the corresponding check values, and checks values in the same
+value sub column each time. The
+<b>AND</b> group of arguments is created by indenting two or more arguments. The
+name of the first argument in a group must be left
+unintended.
+    </p>
+ 
+
+    <h4>
+<a name="score_algorithm76"></a><a name="_SCORE_Algorithm"></a>SCORE Algorithm
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The <b>SCORE</b> algorithm calculates the sum of weighted ratings or scores for all
+matched cases. The
+<b>SCORE</b> algorithm has the following mandatory columns:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+names
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+operations
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+weight
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+values
+        </p>
+
+      </li>
+    </ul>
+    
+
+    <p class="MsoBodyText">
+The algorithm expects that the first row contains <b>Score,</b> which is a list of scores or ratings added to the result sum if an
+argument matches the check value in the corresponding sub
+column.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image057.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 35: An example of the SCORE algorithm table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The SCORE algorithm works up to down and left to right. It takes the
+argument value in the first row and checks it against values from left
+to right until a match is found. When a match is found, the algorithm
+takes the score value in the corresponding sub column and multiples it
+by the weight of that row. The product is added to the result sum. After
+that, the next row is checked., The rest of the check values on the same
+row are ignored after the first match. The
+<code>0 </code>value is returned if no match is found.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following limitations apply:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+Only one score can be defined for each row. 
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+AND groups are not supported.
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+Any amount of rows can refer to the same argument.
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+The SCORE algorithm return type is always integer.
+        </p>
+
+      </li>
+    </ul>
+    
+
+    <h4>
+<a name="weighted_algorithm77"></a><a name="_WEIGHTED_Algorithm"></a>WEIGHTED Algorithm
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The <b>WEIGHTED</b> algorithm combines the SCORE and simple MATCH algorithms. The result of
+the SCORE algorithm is passed to the MATCH algorithm as an input value.
+The MATCH algorithm result is returned as the WEIGHTED algorithm
+result.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The WEIGHTED algorithm requires the same columns as the SCORE algorithm.
+Yet it expects that first three rows are
+<b>Return Values, Total Score,</b> and <b>Score.</b> <b>Return Values </b>and<b> Total Score</b> represent the MATCH algorithm, and the <b>Score</b> row is the beginning of the SCORE part.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image058.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 36: An example of the WEIGHTED algorithm table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The WEIGHTED algorithm requires the use of an extra Method table that
+joins the SCORE and MATCH algorithm. Testing the SCORE part can become
+difficult in this case. Splitting the WEIGHTED table into separate SCORE
+and MATCH algorithm tables is
+recommended.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,1838 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Decision Table
+    </title>
+
+    <script>
+var file_name="__DecisionTable.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="decision_table28"></a><a name="_Decision_Table"></a>Decision Table
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+A <b>decision table</b> contains a set of rules describing decision situations where the state
+of a number of conditions determines the execution of a set of actions.
+It is the basic table type used in
+<a name="OLE_LINK6"></a><a name="OLE_LINK5"></a>OpenL Tablets decision making.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following topics are included in this section:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Decision_Table_Structure">Decision Table Structure</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Lookup_Tables">Lookup Tables</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Simple_Decision_Tables">Simple Decision Tables</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Decision_Table_Interpretation">Decision Table Interpretation</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Local_Parameters_in">Local Parameters in Decision Table</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Transposed_Decision_Tables">Transposed Decision Tables</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Working_with_Arrays">Working with Arrays</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Representing_Dates">Representing Date Values</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Representing_Boolean_Values">Representing Boolean Values</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Ranges_types_in">Ranges types in Openl</a>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<a href="__DecisionTable.html#_Using_Calculations_in">Using Calculations in Table Cells</a>
+        </p>
+
+      </li>
+    </ul>
+           
+
+    <h4>
+<a name="decision_table_structure29"></a><a name="_Decision_Table_Structure"></a>Decision Table Structure
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The following is an example of a decision table:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image013.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 6: Decision table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following table describes its structure:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="672">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="3" valign="top" width="672">
+ 
+
+            <p>
+Decision table structure
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="88">
+ 
+
+            <p>
+Row number
+            </p>
+ 
+          </th> 
+          <th valign="top" width="88">
+ 
+
+            <p>
+Mandatory
+            </p>
+ 
+          </th> 
+          <th valign="top" width="496">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+1
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Table header, which has the following pattern:
+          </p>
+ 
+
+          <p class="Tabletext">
+<code>&lt;keyword&gt; &lt;method header&gt;</code>
+          </p>
+ 
+
+          <p class="Tabletext">
+where <code>&lt;keyword&gt;</code> is either &#39;Rules&#39; or &#39;DT&#39; and <code>&lt;method header&gt;</code> is a signature of a method used to access the decision table and
+provide input
+parameters.
+          </p>
+ 
+
+          <p class="Tabletext">
+For example, the table in the preceding diagram can be invoked as
+follows:
+          </p>
+ 
+
+          <p class="Tabletext">
+<code>HelloWrapper tableWrapper = new HelloWrapper();</code>
+          </p>
+ 
+
+          <p class="Tabletext">
+<code>tableWrapper.hello1(15);</code>
+          </p>
+ 
+
+          <p class="Tabletext">
+where <code>HelloWrapper</code> is the wrapper class of the Excel or Word file. For general information
+on wrappers, see
+<a href="__Wrappers.html#_Wrappers">Wrappers</a>.
+          </p>
+ 
+
+          <p class="Tabletext">
+Normally, this row is hidden to business users.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+2 and 3
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+No
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Rows containing table properties. Each application using OpenL Tablets rules can utilize properties for different purposes.
+          </p>
+ 
+
+          <p class="Tabletext">
+For example, a predefined table property &#39;name&#39; is used to
+specify business user oriented name of the table displayed in
+OpenL Web Studio.
+          </p>
+ 
+
+          <p class="Tabletext">
+Although the provided decision table example contains two property rows,
+there can be any number of property rows in a
+table.
+          </p>
+ 
+
+          <p class="Tabletext">
+Normally, property rows are hidden to business users.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+4
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Row consisting of the following cell types:
+          </p>
+ 
+
+          <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="99%">
+ 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <th valign="top" width="22%">
+ 
+
+                <p>
+Type
+                </p>
+ 
+              </th> 
+              <th valign="top" width="59%">
+ 
+
+                <p>
+Description
+                </p>
+ 
+              </th> 
+              <th valign="top" width="17%">
+ 
+
+                <p>
+Examples
+                </p>
+ 
+              </th> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Condition column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="59%">
+ 
+
+                <p class="Tabletext">
+Identifies that the column contains rule condition and its parameters.
+It must start with character &#39;C&#39; followed by a
+number.
+                </p>
+ 
+              </td> 
+              <td valign="top" width="17%">
+ 
+
+                <p class="Tabletext">
+<code>C1, C5, C8</code>
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Horizontal condition column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="59%">
+ 
+
+                <p class="Tabletext">
+Identifies that the column contains horizontal rule condition and its
+parameters. It must start with character &#39;HC&#39; followed by a
+number.
+                </p>
+ 
+
+                <p class="Tabletext">
+Horizontal conditions are used in lookup tables only.
+                </p>
+ 
+              </td> 
+              <td valign="top" width="17%">
+ 
+
+                <p class="Tabletext">
+<code>HC1, HC5, HC8</code>
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Action column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="59%">
+ 
+
+                <p class="Tabletext">
+Identifies that the column contains rule actions. It must start with
+character &#39;A&#39; followed by a
+number.
+                </p>
+ 
+              </td> 
+              <td valign="top" width="17%">
+ 
+
+                <p class="Tabletext">
+<code>A1, A2, A5</code>
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Return value column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="59%">
+ 
+
+                <p class="Tabletext">
+Identifies that the column contains values to be returned to the calling
+program. A table can have multiple return columns, however, only the
+first fired not blank value is
+returned.
+                </p>
+ 
+              </td> 
+              <td valign="top" width="17%">
+ 
+
+                <p class="Tabletext">
+<code>RET1</code>
+                </p>
+ 
+              </td> 
+            </tr> 
+          </table>
+ 
+
+          <p class="Tabletext">
+All other cells in this row are ignored and can be used as comments.
+          </p>
+ 
+
+          <p class="Tabletext">
+If a table contains action columns, the engine executes actions for all
+rules whose conditions are true. If a table has a return column, the
+engine stops processing rules after the first executed rule. If a return
+column has a blank cell and the rule is executed, the engine does not
+stop but continues checking rules in the
+table.
+          </p>
+ 
+
+          <p class="Tabletext">
+Normally, this row is hidden to business users.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+5
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Row containing cells with code statements for condition, action, and
+return value column headers.
+OpenL Tablets supports Java grammar enhanced with OpenL Business Expression (BEX)
+grammar features. For information on the BEX language, see
+<a href="__BEXLanguageOverview.html#_Appendix_A:_BEX">Appendix A: BEX Language Overview</a>.
+          </p>
+ 
+
+          <p class="Tabletext">
+Code in these cells can use any Java objects and methods visible to the OpenL Tablets engine. For information on enabling the OpenL Tablets engine to use custom Java packages, see <a href="__ConfigurationTable.html#_Configuration_Table">Configuration Table</a>.
+          </p>
+ 
+
+          <p class="Tabletext">
+Purpose of each cell in this row depends on the cell above it as
+follows:
+          </p>
+ 
+
+          <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="99%">
+ 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <th valign="top" width="22%">
+ 
+
+                <p>
+Cell above
+                </p>
+ 
+              </th> 
+              <th valign="top" width="77%">
+ 
+
+                <p>
+Purpose
+                </p>
+ 
+              </th> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Condition column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="77%">
+ 
+
+                <p class="Tabletext">
+Specifies the logical expression of the condition. It can reference
+parameters in the method header and parameters in cells
+below.
+                </p>
+ 
+
+                <p class="Tabletext">
+The cell can contain several expressions, but the last expression must
+return a Boolean value. All condition expressions must be true to
+execute a
+rule.
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Horizontal condition
+                </p>
+ 
+              </td> 
+              <td valign="top" width="77%">
+ 
+
+                <p class="Tabletext">
+The same to Condition column header. 
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Action column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="77%">
+ 
+
+                <p class="Tabletext">
+Specifies code to be executed if all conditions of the rule are true.
+The code can reference parameters in the method header and parameters in
+cells
+below.
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="22%">
+ 
+
+                <p class="Tabletext">
+Return value column header
+                </p>
+ 
+              </td> 
+              <td valign="top" width="77%">
+ 
+
+                <p class="Tabletext">
+Specifies expression used for calculating the return value. The type of
+the last expression must match the return value specified in the method
+header. The explicit return statement is also
+supported.
+                </p>
+ 
+
+                <p class="Tabletext">
+This cell can reference parameters in the method header and parameters
+in cells
+below.
+                </p>
+ 
+              </td> 
+            </tr> 
+          </table>
+ 
+
+          <p class="Tabletext">
+Normally, this row is hidden to business users.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+6
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Row containing parameter definition cells. Each cell in this row
+specifies the type and name of parameters in cells below
+it.
+          </p>
+ 
+
+          <p class="Tabletext">
+Parameter name must be one word corresponding to Java identification
+rules.
+          </p>
+ 
+
+          <p class="Tabletext">
+Parameter type must be one of the following:
+          </p>
+ 
+
+          <ul>
+            <li>
+
+              <p>
+primitive Java types
+              </p>
+
+            </li>
+          </ul>
+ 
+
+          <ul>
+            <li>
+
+              <p>
+Java classes visible to the engine
+              </p>
+
+            </li>
+          </ul>
+ 
+
+          <ul>
+            <li>
+
+              <p>
+one-dimensional arrays of the above types as described in <a href="__DecisionTable.html#_Arrays">Working with Arrays</a>
+              </p>
+
+            </li>
+          </ul>
+ 
+
+          <ul>
+            <li>
+
+              <p>
+data tables or their attributes as described in <a href="__DataTable.html#_Using_Data_Types">Using Advanced Data Tables</a>
+              </p>
+
+            </li>
+          </ul>
+ 
+
+          <p class="Tabletext">
+Normally, this row is hidden to business users.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+7
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Descriptive column titles. The rule engine does not use them in
+calculations but they are intended for business users working with the
+table. Cells in this row can contain any arbitrary text and be of any
+layout that does not correspond to other table parts. The height of the
+row is determined by the first cell in the
+row.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+8 and below
+          </p>
+ 
+        </td> 
+        <td valign="top" width="88">
+ 
+
+          <p class="Tabletext">
+Yes
+          </p>
+ 
+        </td> 
+        <td valign="top" width="496">
+ 
+
+          <p class="Tabletext">
+Concrete parameter values.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <h4>
+<a name="lookup_tables30"></a><a name="_Lookup_Tables"></a>Lookup Tables
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Lookup table is a special modification of Decision table which
+simultaneously contains vertical and horizontal conditions and returns
+value on crossroads of matching condition
+values.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+That means condition values could appear either on the left of the
+lookup table or on the top of it. The values on the left are called
+&quot;vertical&quot; and values on the top are called
+&quot;horizontal&quot;.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The Horizontal Conditions are marked as HC1, HC2, etc. Every lookup
+matrix should starts from HC or RET column. The first HC or RET column
+should go after all vertical conditions (C, Rule, comment, etc columns).
+RET section can be placed in any place of lookup headers row .HC columns
+do not have Titles
+section.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Lookup table must have:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+at least one vertical condition (C)
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+at least one horizontal condition (HC)
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+exactly one return column (RET)
+        </p>
+
+      </li>
+    </ul>
+   
+
+    <p class="MsoBodyText">
+Lookup table can have:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+Rule column
+        </p>
+
+      </li>
+    </ul>
+ 
+
+    <p class="MsoBodyText">
+Lookup table cannot have comment column!
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Advanced usage:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+Lookup table (in theory) might have vertical Actions which will be
+processed the same way as vertical
+conditions.
+        </p>
+
+      </li>
+    </ul>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image015.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 7: A lookup table example
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Colors identify how values are related to conditions. The same table
+represented as a simple decision table
+follows:
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image017.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 8: Lookup table representation as a simple decision table
+    </p>
+ 
+    <h5>
+<a name="implementation_details31"></a>Implementation Details
+    </h5> 
+
+    <p class="MsoBodyText">
+<i>(Just for your information. This passage can be interesting to
+understand internal
+OpenL Tablets logic.)</i>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+At first the table goes through parsing and validation. On parsing all
+parts of the table such as header, columns headers, vertical conditions,
+horizontal conditions, return column and their values are extracted. On
+validation OpenL checks if the table structure is
+proper.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+To work with this kind of table <code>TransformedGridTable</code> object is created as constructor parameters it has an original grid
+table of lookup table (without header) and the
+<code>CoordinatesTransformer</code> that converts table coordinates to work with both vertical and
+horizontal
+conditions.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+As theresult we get a <code>GridTable</code> and works with it as a simple decision table structure, all coordinates
+transformations with lookup structure goes inside. Work with
+columns/rows is based on physical (not logical) structure of the
+table.
+    </p>
+ 
+
+    <h4>
+<a name="simple_decision_tables32"></a><a name="_Decision_Table_Interpretation"></a><a name="_Simple_Decision_Tables"></a>Simple Decision Tables
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Practice shows that most of decision tables have simple structure: there are conditions for each input parameter of
+decision table (that
+<span class="shorttext">check equality of input and condition values)</span> and return column. Because of this fact, OpenL Tablets have simplified decision table representation. Simple decision table
+allows skipping condition and return columns declarations and table will
+consist of header, properties (optional), column titles and
+condition/return values. The only restriction for simple decision table
+is that condition values must be of the same type as input parameters
+and return values must have type of return type from decision table
+header.
+    </p>
+ 
+    <h5>
+<a name="simlerules_table33"></a><a name="_SimleRules_Component"></a>SimleRules Table
+    </h5> 
+
+    <p class="MsoBodyText">
+Usual decision table which has simple conditions for each parameter and
+simple return can be easyly represented as SimpleRules
+table.
+    </p>
+ 
+    <h6>
+<a name="header_format34"></a>Header format:
+    </h6> 
+
+    <p class="MsoBodyText">
+SimpleRules &lt;Return type&gt; methodName(&lt;Parameter type 1&gt;
+parameterName1, (&lt;Parameter type 1&gt;
+parameterName1,&#133;.)
+    </p>
+ 
+    <h6>
+<a name="simplerules_table_example35"></a>SimpleRules Table Example
+    </h6> 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image019.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 9: SimpleRules table example
+    </p>
+ 
+    <h5>
+<a name="simlelookup_table36"></a><a name="_SimleLookup_Component"></a>SimleLookup Table
+    </h5> 
+
+    <p class="MsoBodyText">
+Usual lookup decision table with simple conditions that check equality <span class="shorttext">of input parameter and condition value</span> and simple return can be easy represented as SimpleLookup table. This
+table is similar to SimpleRules table but has horizontal conditions.
+Number of parameters that will be associated with horizontal conditions
+is determined by height of the first column title cell.
+
+    </p>
+ 
+    <h6>
+<a name="header_format37"></a>Header format:
+    </h6> 
+
+    <p class="MsoBodyText">
+SimpleLookup &lt;Return type&gt; methodName(&lt;Parameter type 1&gt;
+parameterName1, (&lt;Parameter type 1&gt;
+parameterName1,&#133;.)
+    </p>
+ 
+    <h6>
+<a name="simplelookup_table_example38"></a>SimpleLookup Table Example
+    </h6> 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image021.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 10: SimpleLookup table example
+    </p>
+ 
+
+    <h4>
+<a name="decision_table_interpretation39"></a>Decision Table Interpretation
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Rules inside decision tables are processed one by one in the order they
+are placed in the table. A rule is executed only when all its conditions
+are true. If at least one condition returns false, all other conditions
+in the same row are ignored. Absence of a parameter in a condition cell
+is interpreted as a true value. Blank action and return value cells are
+ignored.
+    </p>
+ 
+
+    <h4>
+<a name="local_parameters_in_decision_table40"></a><a name="_Local_Parameters_in"></a>Local Parameters in Decision Table
+    </h4>
+ 
+
+    <p>
+When declaring Decision table users have to put next info in header:
+column type, code snippet, declarations of parameters,
+titles.
+    </p>
+ 
+
+    <p>
+Recent experience shows that in 95% of cases users put very simple logic
+in code snippet such as just access to some field from input parameters.
+In this case the parameters declarations for the column are overhead and
+are
+useless.
+    </p>
+ 
+    <h5>
+<a name="simplified_declarations41"></a>Simplified declarations
+    </h5> 
+    <h6>
+<a name="case#142"></a>Case#1
+    </h6> 
+
+    <p class="MsoBodyText">
+The following image represents situation when user should provide
+expression and simple equal operation for condition
+declaration.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image023.jpg" />
+    </div>
+ 
+
+    <p align="center" class="MsoBodyText">
+<i>Figure </i><i>11</i><i>: Decision Table where user should provide expression and simple equal
+operation for condition
+declaration</i>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+This is code snippet can be simplified as shown on the next image.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image025.jpg" />
+    </div>
+ 
+
+    <p align="center" class="MsoBodyText">
+<i>Figure </i><i>12</i><i>: Simplified Decision Table </i>
+    </p>
+ 
+    <h5>
+<a name="how_it_works43"></a>How it works?
+    </h5> 
+
+    <p class="MsoBodyText">
+<i>(Just for your information. This passage can be interesting to
+understand internal
+OpenL Tablets logic.)</i>
+    </p>
+ 
+
+    <p class="MsoNormal">
+OpenL engine creates required parameter automatically when user omits
+parameter declaration with the following
+information:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="2">
+
+        <p>
+parameter name will be &quot;P1&quot;, where 1 is index of parameter
+        </p>
+
+      </li>
+      <li value="3">
+
+        <p>
+type of parameter will be the same as expression type (in our case it
+will be
+boolean)
+        </p>
+
+      </li>
+    </ol>
+  
+
+    <p class="MsoNormal">
+In the next step OpenL will create appropriate condition evaluator.
+    </p>
+ 
+    <h6>
+<a name="case#244"></a>Case#2
+    </h6> 
+
+    <p class="MsoBodyText">
+The following image represents situation when user can omit parameter
+name in
+declaration.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image027.jpg" />
+    </div>
+ 
+
+    <p align="center" class="MsoBodyText">
+<i>Figure </i><i>13</i><i>: Decision Table where user can omit name in declaration</i>
+    </p>
+ 
+
+    <p class="MsoNormal">
+As mentioned in previous case OpenL engine generates parameter name and
+user can use it in expression but in this case user must provide local
+parameter type because expression type has different type than
+parameter.
+    </p>
+ 
+
+    <h4>
+<a name="transposed_decision_tables45"></a><a name="_Transposed_Decision_Tables"></a>Transposed Decision Tables
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Sometimes decision tables look more convenient in transposed format
+where columns become rows and rows become columns. For example, a
+transposed version of the previously shown decision table resembles the
+following:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image029.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 14: Transposed decision table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets automatically detects transposed tables and is able to process them
+correctly.
+    </p>
+ 
+
+    <h4>
+<a name="working_with_arrays46"></a><a name="_Arrays"></a><a name="_Arrays_in_Decision"></a><a name="_Working_with_Arrays"></a>Working with Arrays
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Arrays can be defined as follows for all tables that have properties of
+the
+<code>enum[]</code> type and for data tables with fields of the array type:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+horizontally
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+vertically
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+comma separated arrays
+        </p>
+
+      </li>
+    </ul>
+   
+
+    <p class="MsoBodyText">
+The first option is to arrange array values horizontally using multiple
+subcolumns. The following is an example of this
+approach:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image030.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 15: Arranging array values horizontally
+    </p>
+ 
+
+    <p class="MsoBodyText">
+In this example, the contents of the <code>set</code> variable for the first rule are <code>[1,3,5,7,9]</code> and for the second rule <code>[2,4,6,8]</code>. Values are read from left to right.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The second option is to present parameter values vertically as follows:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image031.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 16: Arranging array values vertically
+    </p>
+ 
+
+    <p class="MsoBodyText">
+In the second case, the boundaries between rules are determined by the
+height of the leftmost cell. Therefore, an additional column must be
+added to the table to specify boundaries between
+arrays.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+In both cases, empty cells are not added to the array.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The third option is to define an array separating values by a comma. If
+the value itself contains a comma, it must be escaped using back slash
+symbol
+&#147;<code>\</code>&#148;<code></code>putting it before the comma.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image033.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 17: Array values separated by comma
+    </p>
+ 
+
+    <p class="MsoBodyText">
+In this example, the array consists of the following values:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+test 1
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+test 3, 4
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+test 2 
+        </p>
+
+      </li>
+      <li>
+
+        <div>
+<img border="0" hspace="1" src="images/__image035.jpg" />
+        </div>
+
+      </li>
+
+      <p class="caption">
+Figure 17: Array values separated by comma. The second example
+      </p>
+
+    </ul>
+      
+
+    <p class="MsoBodyText">
+In this example, the array consists of the following values:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+value1
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+value2
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+value3
+        </p>
+
+      </li>
+    </ul>
+   
+    <h5>
+<a name="openl_methods_helpers_to_work_with_arrays47"></a>OpenL methods helpers to work with arrays
+    </h5> 
+
+    <p class="MsoNormal">
+To facilitate work with arrays, OpenL Tablets provides two methods, one
+of them determines whether a particular element is included in an
+array:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>contains(Object[] ary, Object ojb)</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The other one checks if one array contains all elements from the other:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>contains(Object[] ary1, Object[] ary2)</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+These methods work with Java objects, also there are methods with same
+functionality for all primitive types. The following example displays a
+table using the
+<code>contains</code> method:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image036.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 18: Checking arrays in conditions
+    </p>
+ 
+
+    <p class="MsoNormal">
+In this example, the contents of the set variable for the first rule are
+[1,3,5,7,9] and for the second rule [2,4,6,8]. Values are read from left
+to
+right.
+    </p>
+  
+
+    <h4>
+<a name="representing_date_values48"></a><a name="_Representing_Dates"></a>Representing Date Values
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+To represent date values in table cells, the following format must be
+used:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>&#39;&lt;month&gt;/&lt;date&gt;/&lt;year&gt;</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The value must always be preceded with an apostrophe. Excel treats these
+values as plain text and does not convert to any specific date
+format.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following are valid date value examples:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>&#39;5/7/1981</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>&#39;10/20/2002</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<code>OpenL Tablets also recognizes the native Excel date format.</code>
+    </p>
+ 
+
+    <h4>
+<a name="representing_boolean_values49"></a><a name="_Representing_Boolean_Values"></a>Representing Boolean Values
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets supports the following formats of Boolean values:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+True, TRUE, Yes, YES
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+False, FALSE, No, NO
+        </p>
+
+      </li>
+    </ul>
+  
+
+    <p class="MsoBodyText">
+<code>OpenL Tablets also recognizes the Excel Boolean value, such as native Excel Boolean
+value TRUE or FALSE. For more information on Excel Boolean values, see
+Excel
+help.</code>
+    </p>
+ 
+
+    <h4>
+<a name="ranges_types_in_openl50"></a><a name="_Ranges_types_in"></a>Ranges types in Openl
+    </h4>
+ 
+
+    <p class="MsoNormal">
+In Openl there are 2 types to work with ranges :
+    </p>
+ 
+
+    <p class="aCxSpFirst">
+IntRange.
+    </p>
+ 
+
+    <p class="aCxSpLast">
+DoubleRange.
+    </p>
+ 
+
+    <p class="MsoNormal">
+There are 3 ways to create IntRange:
+    </p>
+ 
+
+    <p class="aCxSpFirst">
+1.new IntRange(int min_number, int max_number) &#150; it will cover all
+the numbers between min_number and max_number, including
+borders.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+2.new IntRange(Integer value) &#150; it will cover only given value as the
+beginning and the end of the
+range.
+    </p>
+ 
+
+    <p class="aCxSpLast">
+3.new IntRange(String rangeExpression).Borders will be parsed by formats of rangeExpression.
+    </p>
+ 
+
+    <p class="MsoNormal">
+The same formats and restrictions are used in DoubleRange. 
+    </p>
+  
+    <h5>
+<a name="supported_range_formats51"></a>Supported range formats:
+    </h5> 
+
+    <p class="aCxSpFirst">
+1.&#147;&lt;min_number&gt; - &lt;max_number&gt;&#148; - borders will be
+included to
+range.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+2.&#147;&lt;min_number&gt; .. &lt;max_number&gt;&#148; &#150; the same as
+1.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+3.&#147;&lt;min_number&gt; &#133; &lt;max_number&gt;&#148; - borders will
+not be included to range.
+Important: using of &quot;..&quot; and &quot;...&quot; requires spaces
+between numbers and
+dots.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+4.&#147;&lt;&lt;max_number&gt;&#148; &#150; the min_number will be
+Integer.MIN_VALUE and will be included to range. max_number will be out
+of the
+range.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+5.&#147;&lt;=&lt;max_number&gt;&#148;- the min_number will be the same as in previous case, max_number will
+be also included to
+range.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+6.&#147;&gt;&lt;min_number&gt;&#148; - max_number in current case will be
+the Integer.MAX_VALUE and will be included to range. min_number will be
+out of range.
+
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+7.&#147;&gt;=&lt;min_number&gt;&#148; &#150; max_number will be the same
+as in previous case. min_number will be included to
+range.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+8.&#147;&lt;min_number&gt;+&#148; &#150; The same to &#147;&gt;=
+&lt;min_number&gt;&#148;
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+9.&#147;[&lt;min_number&gt;; &lt;max_number&gt;&#148; - mathematic
+definition for ranges with using of square brackets for including
+borders and round brackets for not
+including.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+10.&#147;[&lt;min_number&gt; .. &lt;max_number&gt;)&#148; &#150; brackets
+are used to include or not borders.
+See 9.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+11.&#147;&lt;min_number&gt; and more&#148; &#150; the same to 7.
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+12.&#147;more than &lt;min_number&gt;&#148; &#150; the same to 6.
+    </p>
+ 
+
+    <p class="aCxSpLast">
+13.&#147;less than &lt;max_number&gt;&#148; -the same to 4.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Also numbers can be enhanced with $ sign as prefix and K, M, B as
+postfix, e.g. $1K = 1000. For using negative values use &#145;-&#146;
+(minus) sign before number (e.g.
+-&lt;number&gt;).
+    </p>
+  
+    <h5>
+<a name="using_ranges_types_in_decision_tables52"></a>Using ranges types in Decision Tables
+    </h5> 
+
+    <p class="MsoNormal">
+For example, we have the next Decision table. The column of type
+IntRange contains code statement of type short. So the cell may contain
+value of different types. When using IntRange, for user convenience it
+is possible to have code statement cell of following
+types:
+    </p>
+ 
+
+    <p class="aCxSpFirst">
+byte
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+short
+    </p>
+ 
+
+    <p class="aCxSpLast">
+int
+    </p>
+ 
+
+    <div class="MsoNormal">
+<img border="0" hspace="1" src="images/__image038.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 19: Decision table with IntRange
+    </p>
+  
+
+    <p class="MsoNormal">
+Be careful with using Integer.MAX_VALUE in Decision table. If there is a
+range with
+max_number
+    </p>
+ 
+
+    <p class="MsoNormal">
+equal to Integer.MAX_VALUE (e.g. [100; 2147483647]) it won`t be included
+to range. It is a known
+issue.
+    </p>
+ 
+
+    <p class="MsoNormal">
+When using DoubleRange, for user convenience it is possible to have code
+statement cell of following
+types:
+    </p>
+ 
+
+    <p class="aCxSpFirst">
+byte
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+short
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+int
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+long
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+float
+    </p>
+ 
+
+    <p class="aCxSpLast">
+<code></code>double<code></code>
+    </p>
+ 
+
+    <h4>
+<a name="using_calculations_in_table_cells53"></a><a name="_Using_Calculations_in"></a>Using Calculations in Table Cells
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets can perform mathematical calculations involving method input parameters
+in table cells. For example, instead of returning a concrete number, a
+rule can return a result of a calculation involving one of the input
+parameters. Calculation result type must match the type of the cell.
+Text in cells containing calculations must start with an apostrophe
+followed by =. Excel treats such values as plain text. Alternatively,
+OpenL Tablets code can be enclosed by <code>{</code><code>}</code>.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following decision table demonstrates calculations in table cells:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image039.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 19: Decision table with calculations
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The table transforms a 12 hour time format into a 24 hour time format.
+The column
+<code>RET1</code> contains two cells that perform calculations with the input parameter <code>ampmHr</code>.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Calculations use regular Java syntax, similar to what is used in
+conditions and
+actions.
+    </p>
+ 
+
+    <p class="Note">
+<b>Note: </b>Excel formulas are not supported by OpenL Tablets. They are used as precalculated values.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

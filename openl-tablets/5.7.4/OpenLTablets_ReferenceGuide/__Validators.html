@@ -1,0 +1,154 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Validators
+    </title>
+
+    <script>
+var file_name="__Validators.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="validators111"></a>Validators
+    </h3>
+ 
+
+    <p>
+All possible validators are stored in <code>ICompileContext</code> of OpenL class. (The default compile context is <code>org.openl.xls.RulesCompileContext</code> that is generated automatically).<br /> Validators get the OpenL and array of <code>TableSyntaxNodes</code> that represent tables for check and must return <code>ValidationResult</code>.<br /> <code>ValidationResult</code>:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+status(fail or success) and
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+all error/warn messages that occured
+        </p>
+
+      </li>
+    </ul>
+  
+
+    <p class="MsoBodyText">
+<b>Table properties validators</b>
+    </p>
+ 
+
+    <p>
+Table properties that is described in <code>TablePropertyDefinition.xlsx</code> can have constraints. Some constraints have predifined validators
+associated with
+them.
+    </p>
+ 
+    <h5>
+<a name="adding_own_property_validator112"></a><a name="OpenLtablesvalidationmechanism-Addingown"></a>Adding own property validator:
+    </h5> 
+
+    <ol type="1">
+      <li value="1">
+
+        <p>
+Add constraint:
+        </p>
+
+      </li>
+    </ol>
+ 
+
+    <p class="MsoNormal">
+1.1.Define constraint in TablePropertyDefinition.xlsx(constraints field)
+    </p>
+ 
+
+    <p class="MsoNormal">
+1.2.Create constraint class and add it into the ConstraintFactory
+    </p>
+  
+
+    <ol type="1">
+      <li value="2">
+
+        <p>
+Create own validator
+        </p>
+
+      </li>
+    </ol>
+ 
+
+    <p class="MsoNormal">
+2.1.Create class of your validator and define in method
+org.openl.codegen.tools.type.TablePropertyValidatorsWrapper.init()
+constraint associated with
+validator.
+    </p>
+ 
+
+    <p class="MsoNormal">
+2.2.If it needed you can modify velosity script
+RulesCompileContext-validators.vm in project org.openl.rules.gen that
+will generate
+org.openl.xls.RulesCompileContext
+    </p>
+ 
+
+    <ol type="1">
+      <li>
+
+        <p>
+2.3.Run org.openl.codegen.tools.GenRulesCode.main(String[]) to generate
+new org.openl.xls.RulesCompileContext with your
+valiadator
+        </p>
+
+      </li>
+      <li value="3">
+
+        <p>
+Write unit tests!
+        </p>
+
+      </li>
+    </ol>
+   
+
+    <p class="MsoBodyText">
+<b>Existing validators</b>
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+<b>Unique in module</b> validator checks uniqueness in module of some property
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<b>Active table validator</b> checks correctness of &quot;active&quot; property. Only one active
+table
+        </p>
+
+      </li>
+    </ul>
+   <br clear="all" />
+  </body>
+</html>

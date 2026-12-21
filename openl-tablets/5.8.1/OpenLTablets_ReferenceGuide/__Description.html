@@ -1,0 +1,122 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Description
+    </title>
+
+    <script>
+var file_name="__Description.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="description110"></a>Description
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+OpenL engine supports rules overloading by metadata (table properties).
+What is this? Sometimes user needs business rules that work differently
+but have same
+inputs.<br /> Lets imagine that you provide vehicle insurance and have calculation
+premium rule for it. For example, the algorithm of premium calculation
+is
+following:
+    </p>
+ 
+    <pre>
+<code>PREMIUM = RISK_PREMIUM + VEHICLE_PREMIUM + DRIVER_PREMIUM - BONUS</code>
+    </pre> 
+
+    <p>
+For different states you have different bonus calculation policies. In
+simple way for all states you must have different
+calculations:
+    </p>
+ 
+    <pre>
+<code>PREMIUM_1 = RISK_PREMIUM + VEHICLE_PREMIUM + DRIVER_PREMIUM - BONUS_1,
+for state
+#1</code>
+    </pre>
+    <pre>
+<code>PREMIUM_2 = RISK_PREMIUM + VEHICLE_PREMIUM + DRIVER_PREMIUM - BONUS_2,
+for state
+#2</code>
+    </pre>
+    <pre>
+<code>...</code>
+    </pre>
+    <pre>
+<code>PREMIUM_N = RISK_PREMIUM + VEHICLE_PREMIUM + DRIVER_PREMIUM - BONUS_N,
+for state
+#N</code>
+    </pre> 
+
+    <p>
+OpenL engine provides more elegant solution for this case.
+    </p>
+ 
+    <pre>
+<code>PREMIUM = RISK_PREMIUM + VEHICLE_PREMIUM + DRIVER_PREMIUM - BONUS*</code>
+    </pre>
+    <pre>
+<code>BONUS_1, for state #1</code>
+    </pre>
+    <pre>
+<code>BONUS_2, for state #2</code>
+    </pre>
+    <pre>
+<code>...</code>
+    </pre>
+    <pre>
+<code>BONUS_N, for state #N</code>
+    </pre> 
+
+    <p>
+So you have one common calculate premium rule and several different
+rules for bonus calculation. When you run premium calculation you should
+provide current state as additional input for OpenL engine to choose the
+appropriate rule. Using this information OpenL makes decision which
+bonus method should be used (invoked). This kind of information is
+called runtime data and should be set
+into<i>runtime context</i> before you run the calculations.
+    </p>
+ 
+
+    <p>
+The following OpenL tables snippet shows our sample in action:
+    </p>
+ 
+
+    <p align="center">
+<br /> <img border="0" src="images/SMPUserimage063.jpg" /><img border="0" src="images/SMPUserimage065.jpg" /><img border="0" src="images/SMPUserimage067.jpg" />
+    </p>
+ 
+
+    <p class="caption">
+Figure 41: Overloaded by properties group of Decision Tables
+    </p>
+ 
+
+    <p>
+All tables for bonus calculation have the same declaration but different
+<i>state</i> property value.
+    </p>
+ 
+
+    <p>
+OpenL has predefined runtime context which already has several
+properties.
+<br /> Refer See Business Dimension properties (dimensional column table) in<code>TablePropertiesDefinitions.xlsx</code>document for more details.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

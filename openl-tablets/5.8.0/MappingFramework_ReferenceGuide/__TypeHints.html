@@ -1,0 +1,363 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Type hints
+    </title>
+
+    <script>
+var file_name="__TypeHints.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="type_hints34"></a>Type hints
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Type hints concept the same as a field type concept but it&#146;s
+provided for deep mapping use
+case.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Field type hints value is array of class names (see <a href="__Links.html#_Links">OpenL Tablets documentation</a> for more information about array definitions). Each of them will be
+used as a type of appropriate field in defined field
+path.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="567">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>fieldBHint</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>Field B Hint</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p align="left" class="MsoNormal">
+srcField.stringField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p align="left" class="MsoNormal">
+destField.nestedField.stringField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p align="left" class="MsoNormal">
+DestType, NestedType
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">26</span><span class="SubtleEmphasis">. Type hints usage example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Field type hints can be simplified if you would like to skip class type
+definition for appropriate field in defined field
+path.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="567">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>fieldBHint</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p class="MsoNormal">
+<b>Field B Hint</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="104">
+ 
+
+            <p align="left" class="MsoNormal">
+srcField.stringField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="168">
+ 
+
+            <p align="left" class="MsoNormal">
+destField.nestedField.stringField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="168">
+ 
+
+            <p align="left" class="MsoNormal">
+,NestedType
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">27</span><span class="SubtleEmphasis">. Simplified type hints definition example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Note that leading comma is not omitted because we should keep
+correspondence between fields and hints. Trailing commas can be omitted,
+for example,
+<span class="Style1Char">NestedType, , ,</span> is equal <span class="Style1Char">NestedType</span> but <span class="Style1Char">NestedType,,,OtherType </span>is not equal <span class="Style1Char">NestedType,OtherType</span>.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

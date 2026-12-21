@@ -1,0 +1,406 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Table Recognition Algorithm
+    </title>
+
+    <script>
+var file_name="__TableRecognitionAlgorithm.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="table_recognition_algorithm18"></a><a name="_Table_Recognition_Algorithm"></a>Table Recognition Algorithm
+    </h2>
+ 
+
+    <p class="MsoBodyText">
+This section describes the algorithm of how the OpenL Tablets engine looks for supported tables in Excel or Word files. It is
+important to build tables according to requirements of this algorithm;
+otherwise the tables will not be recognized
+correctly.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets utilizes Excel concepts of workbooks and worksheets. These can be
+represented and maintained in multiple Excel files. Each workbook is
+comprised of one or more worksheets used to separate information by
+categories. Each worksheet, in turn, is comprised of one or more tables.
+Workbooks can include tables of different types, each of which can
+support a different underlying logic.
+
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following is the general table recognition algorithm:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="1">
+
+        <p>
+The engine looks into each spreadsheet and tries to identify logical
+tables.
+        </p>
+
+      </li>
+
+      <p class="listcontinue">
+Logical tables must be separated by at least one empty row or column or
+start at the very first row or column. Table parsing is performed from
+left to right and from top to bottom. The first populated cell that does
+not belong to a previously parsed table becomes the top-left corner of a
+new logical
+table.
+      </p>
+
+      <li>
+
+        <p>
+The engine reads text in the top left cell of a recognized logical table
+to determine its
+type.
+        </p>
+
+      </li>
+
+      <p class="listcontinue">
+If the top left cell of a table starts with a predefined keyword then
+such table is recognized as an
+OpenL Tablets table.
+      </p>
+
+      <p class="listcontinue">
+The following are the supported keywords:
+      </p>
+
+      <li>
+
+        <p>
+The engine determines the width and height of the table using populated
+cells as
+clues.
+        </p>
+
+      </li>
+    </ol>
+     
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="648">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="648">
+ 
+
+            <p>
+Table type keywords
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="224">
+ 
+
+            <p>
+Keyword
+            </p>
+ 
+          </th> 
+          <th valign="top" width="424">
+ 
+
+            <p>
+Table type
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Rules</code> or <code>DT</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__DecisionTable.html#_Decision_Table">Decision Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Data</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__DataTable.html#_Data_Table">Data Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Datatype</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__DataTypeTable.html#_Data_Type_Table">Data Type Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Testmethod</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__TestTable.html#_Test_Table">Test Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Runmethod</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__RunMethodTable.html#_Run_Method_Table">Run Method Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Method</code> or <code>Code</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__MethodTable.html#_Method_Table_">Method Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Environment</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__ConfigurationTable.html#_Configuration_Table">Configuration Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Properties</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__PropertiesTable.html#_Properties_Table">Properties Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>Spreadsheet</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__SpreadsheetTable.html#_Spreadsheet_Table">Spreadsheet Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>ColumnMatch</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__SpreadsheetTable.html#_Column_Match_Table">Column Match Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>TBasic</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__TBasicTable.html#_Tbasic_Table">TBasic Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>SimpleRules</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__DecisionTable.html#_SimleRules_Component">SimleRules Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="224">
+ 
+
+          <p class="Tabletext">
+<code>SimpleLookup</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="424">
+ 
+
+          <p class="Tabletext">
+<a href="__DecisionTable.html#_SimleLookup_Component">SimleLookup Table</a>
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <p class="listcontinue">
+All tables that do not have any of the preceding keywords in the top
+left cell are ignored. They can be used as comments in Excel or Word
+files.
+    </p>
+  
+
+    <p class="MsoBodyText">
+It is good practice to merge all cells in the first table row, so the
+first row explicitly specifies the table width. The first row is called
+the table
+<b>header. </b>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<b><i>Tip: </i></b><i>To put a table title before the header row, an empty row must be used
+between the title and the first row of the actual
+table.</i>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

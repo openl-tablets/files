@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Chapter 3: OpenL Business Expression Language (BEX)">
+<topic label="Java Business Object Model as Basis for OpenL Business Vocabulary(OBV)" href="__JavaBusinessObjectModelAsBasisForOpenLBusinessVocabulary.html"></topic>
+<topic label="New Keywords, how to avoid possible naming conflicts" href="__NewKeywordsHowToAvoidPossibleNamingConflicts.html"></topic>
+<topic label="Simplifying Expressions with explanatory variables" href="__SimplifyingExpressionsWithExplanatoryVariables.html"></topic>
+<topic label="Simplifying Expressions by Using "Unique in Scope" concept" href="__SimplifyingExpressionsByUsingUniqueInScopeConcept.html"></topic>
+<topic label="OpenL Vocabulary and OpenL BEX" href="__OpenLVocabularyAndOpenLBEX.html"></topic>
+<topic label="Future developments, compatibility etc." href="__FutureDevelopmentsCompatibilityEtc.html"></topic>
+<topic label="OpenL Programming Language Framework" href="__OpenLProgrammingLanguageFramework.html"><topic label="OpenL Grammars" href="__OpenLGrammars.html"></topic>
+<topic label="Context, Variables and Types" href="__ContextVariablesAndTypes.html"></topic>
+<topic label="OpenL Type System" href="__OpenLTypeSystem.html"></topic>
+<topic label="OpenL Tablets as OpenL Type extension" href="__OpenLTabletsAsOpenLTypeExtension.html"></topic>
+<topic label="Operators" href="__Operators.html"></topic>
+<topic label="Binary Operators' Semantic Map" href="__BinaryOperatorsSemanticMap.html"></topic>
+<topic label="Unary Operators" href="__UnaryOperators.html"></topic>
+<topic label="Cast Operators" href="__CastOperators.html"></topic>
+<topic label="Strict equality and relation operators" href="__StrictEqualityAndRelationOperators.html"></topic>
+<topic label="The list of org.openl.j Operators" href="__TheListOfOrgOpenlJOperators.html"></topic>
+</topic>
+</toc>

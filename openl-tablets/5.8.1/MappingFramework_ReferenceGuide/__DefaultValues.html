@@ -1,0 +1,224 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Default values
+    </title>
+
+    <script>
+var file_name="__DefaultValues.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="default_values24"></a>Default values
+    </h2>
+ 
+
+    <p class="MsoNormal">
+At the field mapping level you can define default value for destination
+field. It will be set into destination property if source value is
+<i>null</i> (see <a href="__OverviewOfFieldMappingAlgorithm.html#_High_level_field">High level field mapping algorithm</a> section for more information).
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="6" nowrap valign="top" width="508">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+<b>fieldADefaultValue</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+<b>fieldBDefaultValue</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+<b>Field A Default Value</b><b></b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+<b>Field B Default Value</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+Some value
+            </p>
+ 
+          </td> 
+          <td valign="top" width="126">
+ 
+
+            <p class="MsoNormal">
+Another value
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">15</span><span class="SubtleEmphasis">. Field default value definition</span>
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Default value is a string value which will be converted into
+field&#146;s type. Currently, default
+valuestring can be converted into the following types: primitive types (int,
+double, short, char, long, boolean, byte,
+float),wrapper types (java.lang.Integer, java.lang.Double, java.lang.Short,
+java.lang.Character, java.lang.Long, java.lang.Boolean, java.lang.Byte,
+java.lang.Float), java.math.BigDecimal, java.math.BigInteger,
+java.lang.String, java.util.Date, java.util.Calendar, complex types
+(constructor with java.lang.String parameter should
+beprovided).
+    </p>
+ <br clear="all" />
+  </body>
+</html>

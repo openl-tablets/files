@@ -1,0 +1,101 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Module Dependencies
+    </title>
+
+    <script>
+var file_name="__ModuleDependencies.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="module_dependencies39"></a>Module Dependencies
+    </h2>
+ 
+
+    <h4>
+<a name="classloaders40"></a>Classloaders
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Dependency class (datatype) resolution mechanism is implemented using
+specialized
+classloading.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Each dependency has its own java classloader. So all classes used while
+compiling specified module (including generated datatype java classes)
+are stored in its
+classloader.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image012.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 5: Dependency classloaders
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<a>The root module contains links to all his dependencies&#146; (bundles)
+classloaders. When loading any class, the root module first checks his
+bundles classloaders if any of them contains already loaded class, as
+shown
+below.</a><a class="msocomanchor" href="won&#39;t be used?.html#_msocom_1" id="_anchor_1" language="JavaScript" name="_msoanchor_1" onmouseout="msoCommentHide(&#39;_com_1&#39;)" onmouseover="msoCommentShow(&#39;_anchor_1&#39;,&#39;_com_1&#39;)">[SZ1]</a><a name="_GoBack"></a> Algorithm:
+    </p>
+ 
+
+    <p class="MsoNormal">
+1.Get all bundle classloaders
+    </p>
+ 
+
+    <p class="MsoNormal">
+2.In each bundle classloader try to find previously loaded class.
+    </p>
+ 
+
+    <p class="MsoNormal">
+3.If class exists, return it. If no, try to load class by this
+classloader.
+    </p>
+ 
+
+    <p class="MsoNormal">
+4.Will be returned the class, that can be found by any bundle classloader.
+    </p>
+  
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image014.gif" />
+    </div>
+  
+
+    <p class="caption">
+Figure 6: Load class from root module
+    </p>
+ 
+
+    <p class="MsoBodyText">
+For dependency management feature please provide appropriate
+DependencyManager object to the entry point for Openl compilation.
+
+    </p>
+   <br clear="all" />
+  </body>
+</html>

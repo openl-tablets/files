@@ -1,0 +1,239 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Editing Tables
+    </title>
+
+    <script>
+var file_name="__EditingTables.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="editing_tables37"></a><a name="_Editing_Tables"></a>Editing Tables
+    </h2>
+ 
+    <h5>
+<a name="editing_comma_array_values_from_ui38"></a>Editing comma array values from UI
+    </h5> 
+
+    <p class="MsoNormal">
+A multi selection window, displaying all values, appears when editing the field defined
+as an array via
+commas.
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <div>
+<img border="0" hspace="1" src="images/__image119.jpg" />
+        </div>
+
+      </li>
+
+      <p class="caption">
+Figure 27: Multi editor in <span class="SpellE">Webstudio</span> for editing comma separated arrays
+      </p>
+
+    </ul>
+  
+
+    <h4>
+<a name="default_and_inherited_properties39"></a>Default and Inherited Properties
+    </h4>
+ 
+
+    <p class="listcontinue">
+If default property values are applied to the table they appear only in
+the UI in the
+<b>Properties </b>section, but not in the table source.
+    </p>
+ 
+
+    <div>
+<img alt="Description: 69" border="0" hspace="1" src="images/__image120.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 28: A default table properties example
+    </p>
+ 
+
+    <p class="listcontinue">
+Module or category level properties appear in a different color in the
+UI and are accompanied with a link to the
+<b>Property</b> table where they are defined. The values are not stored in the table
+but are displayed in the UI, as they are inherited and applied to this
+table.
+    </p>
+ 
+
+    <div>
+<img alt="Description: 73" border="0" hspace="1" src="images/__image121.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 29: A category level properties example
+    </p>
+ 
+    <h5>
+<a name="system_properties40"></a>System Properties
+    </h5> 
+
+    <p class="MsoBodyText">
+<span class="SpellE">OpenL</span> Web Studio applies system properties to each edited or created table. Their values
+are written in the
+table.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The &#147;<span class="SpellE">modifiedBy</span>&#148; property value is set using the currently logged in user. The
+&#147;<span class="SpellE">modifiedOn</span>&#148; property is set according to the current date. These properties
+are applied upon each save. These properties cannot be edited in the
+UI.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The &#147;<span class="SpellE">createdBy</span>&#148; property value is set using the currently logged in user. The
+&#147;<span class="SpellE">createdOn</span>&#148; property is set according to the current date. These properties
+are applied on the first save only while creating or copying a table in
+<span class="SpellE">OpenL</span> Web Studio.
+    </p>
+ 
+
+    <div>
+<img alt="Description: 74" border="0" hspace="1" src="images/__image122.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 30: A system properties example
+    </p>
+ 
+    <h5>
+<a name="properties_for_particular_table_type41"></a>Properties for Particular Table Type
+    </h5> 
+
+    <p class="MsoBodyText">
+When open a table in <span class="SpellE">OpenL</span> Web Studio in properties editor section properties appears depending on the type
+of
+table.<br /> For example, opening Decision Table, as you can see on the picture
+below, there are such properties
+<i>&#39;Validate DT&#39;</i>, <i>&#39;Fail On Miss&#39;</i>, <i>&#39;Return On Miss&#39;</i>.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img alt="Description: decisionTable" border="0" hspace="1" src="images/__image124.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 31: Properties for Decision table type 
+    </p>
+ 
+
+    <p class="MsoBodyText">
+If open a Data Table in this project these properties <span class="SpellE">won`t</span> exist in properties section.
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img alt="Description: dataTable" border="0" hspace="1" src="images/__image126.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 32: There are no properties on Data table that defined for Decision table
+only
+    </p>
+ 
+
+    <p class="MsoBodyText">
+When doing action &#39;Copy&#39;, properties not suitable for current
+table type,
+<span class="SpellE">don`t</span> appears in the wizard.
+    </p>
+ 
+
+    <h4>
+<a name="edit_as_new_version42"></a>Edit as New Version
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The table versioning mechanism is based on copying the existing table
+and is initiated in
+<span class="SpellE">OpenL</span> Web Studio by clicking the <b>Edit Table as New Version</b> <span class="GramE">icon </span><img alt="Description: 44" border="0" src="images/__image127.gif" />. 
+    </p>
+ 
+
+    <p class="MsoBodyText">
+A new table version has the same identity, that is, signature and
+dimensional properties of the previous version. When a new table version
+is created, the previous version becomes inactive, as only one table
+version can be active at a time. By default, all tables are active. An
+example of an inactive table version
+follows:
+    </p>
+ 
+
+    <div>
+<img alt="Description: 42" border="0" hspace="1" src="images/__image128.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 33: An inactive table version
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Versions of the same table are grouped in the module tree under the
+table name. Clicking the table name displays the active version. If all
+tables are set to inactive, the latest created version is
+displayed.
+    </p>
+ 
+
+    <div>
+<img alt="Description: 47" border="0" hspace="1" src="images/__image129.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 34: Displaying table versions in the module tree
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The table version is defined in three digit format, such as 4.0.1. Table
+versions must be set in an increasing
+order.
+    </p>
+ 
+
+    <div>
+<img alt="Description: 41" border="0" hspace="1" src="images/__image130.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 35: Entering a new version number
+    </p>
+ <br clear="all" />
+  </body>
+</html>

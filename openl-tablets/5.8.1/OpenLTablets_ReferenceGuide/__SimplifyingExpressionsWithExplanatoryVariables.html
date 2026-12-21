@@ -1,0 +1,82 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Simplifying Expressions with explanatory variables
+    </title>
+
+    <script>
+var file_name="__SimplifyingExpressionsWithExplanatoryVariables.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="simplifying_expressions_with_explanatory_variables83"></a>Simplifying Expressions with explanatory variables
+    </h2>
+ 
+
+    <p class="MsoNormal">
+For example, we have a (not very) complex expression: 
+    </p>
+ 
+
+    <p>
+In Java: 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<code><b></b></code>
+    </p>
+ 
+
+    <p class="MsoNormal">
+<code><b>(vehicle.agreedValue - vehicle.marketValue) / vehicle.marketValue &gt;
+limitDefinedByUser
+</b></code>
+    </p>
+  
+
+    <p>
+In BEX language you can re-write the same expression in a
+&quot;business-friendly&quot; way:
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+<code><b>(Agreed Value of the vehicle - Market Value of the vehicle) / Market
+Value of the vehicle is more than Limit Defined By User
+</b></code>
+    </p>
+  
+
+    <p>
+Unfortunately, the more complex is the expression, the less
+comprehensible the &quot;natural language&quot; expression becomes.
+OpenL BEX offers you an elegant solution for this problem:
+
+    </p>
+ 
+
+    <p class="CodeBold">
+<code><b>(A - M) / M &gt; X, where <br /> &nbsp;&nbsp;A - Agreed Value of the vehicle, <br /> &nbsp;&nbsp;M - Market Value of the vehicle, <br /> &nbsp;&nbsp;X - Limit Defined By User </b></code>
+    </p>
+ 
+
+    <p>
+The syntax is pretty similar to the one that have been used in
+scientific publications and is easily understood by anybody. We believe,
+that the syntax provides the best mix of mathematical clarity and
+business readability.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

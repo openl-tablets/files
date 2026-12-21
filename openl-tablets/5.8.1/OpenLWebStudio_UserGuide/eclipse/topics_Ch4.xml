@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Chapter 3: Using Rule Editor">
+<topic label="Opening a Module" href="__OpeningAModule.html"></topic>
+<topic label="Managing Projects" href="__ManagingProjects.html"><topic label="Checking Out and Checking In a Project" href="__CheckingOutAndCheckingInAProject.html"></topic>
+<topic label="Uploading Projects to Design Time Repository" href="__UploadingProjectsToDesignTimeRepository.html"></topic>
+<topic label="Reverting Project Changes" href="__RevertingProjectChanges.html"></topic>
+</topic>
+<topic label="Viewing Tables" href="__ViewingTables.html"></topic>
+<topic label="Modifying Tables" href="__ModifyingTables.html"></topic>
+<topic label="Performing a Search" href="__PerformingASearch.html"><topic label="Simple Search" href="__SimpleSearch.html"></topic>
+<topic label="Business Search" href="__BusinessSearch.html"></topic>
+<topic label="Advanced Search" href="__AdvancedSearch.html"></topic>
+<topic label="Index Search" href="__IndexSearch.html"></topic>
+</topic>
+<topic label="Creating New Table" href="__CreatingNewTable.html"><topic label="Datatype table wizard" href="__DatatypeTableWizard.html"></topic>
+</topic>
+<topic label="2) Input Business Name and Category" href="__2InputBusinessNameAndCategory.html"></topic>
+</toc>

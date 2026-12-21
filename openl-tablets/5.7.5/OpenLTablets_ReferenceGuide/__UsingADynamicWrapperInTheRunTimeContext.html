@@ -1,0 +1,232 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Using a Dynamic Wrapper in the Run-time Context
+    </title>
+
+    <script>
+var file_name="__UsingADynamicWrapperInTheRunTimeContext.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="using_a_dynamic_wrapper_in_the_run_time_context103"></a><a name="_Run-time_Context"></a>Using a Dynamic Wrapper in the Run-time Context
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+This section describes the use of the run-time context for dispatching
+rules by dimension properties values, when rules are overloaded by
+properties.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+For example, consider two rules overloaded by dimension properties. Both
+rules have the same
+name.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The first rule, covering an auto policy, follows:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image060.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 38: The auto policy rule
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The second rule, covering a homeowner policy, follows:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image061.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 39: The homeowner policy rule
+    </p>
+ 
+
+    <p class="MsoBodyText">
+A dynamic wrapper enables the user to identify which of these rules must
+be
+executed.
+    </p>
+ 
+
+    <p class="codelines">
+<code>// Getting runtime environment which contains context</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>IRuntimeEnv env = ((IEngineWrapper&lt;simple&gt;)
+rules).getRuntimeEnv();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// Creating context</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>IRulesRuntimeContext context = new DefaultRulesRuntimeContext();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>env.setContext(context);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// define context</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>context.setLob(&quot;Home);</code>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+As a result, the code of the dynamic wrapper with the run-time context
+resembles the
+following:
+    </p>
+ 
+
+    <p class="codelines">
+import static java.lang.System.out;
+    </p>
+  
+
+    <p class="codelines">
+import org.openl.rules.context.DefaultRulesRuntimeContext;
+    </p>
+ 
+
+    <p class="codelines">
+import org.openl.rules.context.IRulesRuntimeContext;
+    </p>
+ 
+
+    <p class="codelines">
+import org.openl.rules.runtime.RuleEngineFactory;
+    </p>
+ 
+
+    <p class="codelines">
+import org.openl.runtime.IEngineWrapper;
+    </p>
+ 
+
+    <p class="codelines">
+import org.openl.vm.IRuntimeEnv;
+    </p>
+ 
+
+    <p class="codelines">
+public class Dynamic_wrapper {
+    </p>
+  
+
+    <p class="codelines">
+public static void main(String[] args) {
+    </p>
+ 
+
+    <p class="codelines">
+//define the interface
+    </p>
+ 
+
+    <p class="codelines">
+RuleEngineFactory&lt;simple&gt; rulesFactory = new
+RuleEngineFactory&lt;simple&gt;(&quot;rules/TemplateRules.xls&quot;,
+simple.class);
+    </p>
+ 
+
+    <p class="codelines">
+simple rules = rulesFactory.newInstance();
+    </p>
+ 
+
+    <p class="codelines">
+// Getting runtime environment which contains context 
+    </p>
+ 
+
+    <p class="codelines">
+IRuntimeEnv env = ((IEngineWrapper&lt;simple&gt;)
+rules).getRuntimeEnv();
+    </p>
+ 
+
+    <p class="codelines">
+// Creating context (most probably in future, the code will be
+different)
+    </p>
+ 
+
+    <p class="codelines">
+IRulesRuntimeContext context = new DefaultRulesRuntimeContext();
+    </p>
+  
+
+    <p class="codelines">
+env.setContext(context);
+    </p>
+ 
+
+    <p class="codelines">
+context.setLob(&quot;Home&quot;);
+    </p>
+ 
+
+    <p class="codelines">
+rules.hello1(12);
+    </p>
+  
+
+    <p class="codelines">
+}
+    </p>
+   
+
+    <p class="codelines">
+}
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Run this class. In the console, ensure that the rule with<b> lob = Home </b>was executed. With the input parameter <b>int = 12,</b> the <b>It is Afternoon, Guys </b>phrase is displayed.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

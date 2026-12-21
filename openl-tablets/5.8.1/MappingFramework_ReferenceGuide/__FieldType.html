@@ -1,0 +1,197 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Field type
+    </title>
+
+    <script>
+var file_name="__FieldType.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="field_type33"></a>Field type
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Field type parameter can be used to define type which should be used for
+current field.
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+For example, <span class="Style1Char">srcField </span>defined as a <span class="Style1Char">BaseType </span>type and <span class="Style1Char">destField</span> defined as a <span class="Style1Char">DestType</span> type. The <span class="Style1Char">DestType</span> type is super type of <span class="Style1Char">CustomType</span> type. At runtime <span class="Style1Char">destField</span> is <span class="Style1Char">CustomType</span> value and you need to tell mapper to map <span class="Style1Char">srcField</span> into <span class="Style1Char">destField</span> as <span class="Style1Char">BaseType </span>value into <span class="Style1Char">CustomType</span> value instead of <span class="Style1Char">BaseType</span> value into <span class="Style1Char">DestType</span> value because, for example, <span class="Style1Char">CustomType</span> value has extra data that should be mapped.In this case you can use <b>fieldBType </b>parameter to define required type of field.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="347">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="57">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>field</b><b>B</b><b>Type</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="57">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>Field B Type</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="57">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p align="left" class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p align="left" class="MsoNormal">
+destField[0]
+            </p>
+ 
+          </td> 
+          <td valign="top" width="95">
+ 
+
+            <p align="left" class="MsoNormal">
+CustomType
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">25</span><span class="SubtleEmphasis">. Field type casting example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Field type can be used for destination field and collection elements
+only.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

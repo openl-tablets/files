@@ -1,0 +1,304 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Custom Converter Class
+    </title>
+
+    <script>
+var file_name="__CustomConverterClass.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="custom_converter_class17"></a>Custom Converter Class
+    </h3>
+ 
+
+    <p class="MsoNormal">
+For more advanced functionality you can define your own custom converter
+implementation class. In this case you have to implement the
+<span class="Style1Char">org.dozer.CustomConverter</span> interface in order for mapper to accept it. Otherwise an exception will
+be thrown.
+
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+<b>public interface</b> CustomConverter {
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+Object convert(Object existingDestinationFieldValue, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Object sourceFieldValue, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; destinationClass, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; sourceClass);
+    </p>
+  
+
+    <p class="MsoNormal">
+}
+    </p>
+  
+
+    <p class="MsoNormal">
+<b>Custom Converters get invoked even when the source value is null, so you
+need to explicitly handle null values in your custom converter
+implementation.</b>
+    </p>
+ 
+
+    <p class="MsoNormal">
+After you created your own implementation of custom converter you should
+register it for usage in mapper.For
+example:
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Map&lt;String, CustomConverter&gt; converters = 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>new</b> HashMap&lt;String, CustomConverter&gt;();
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+converters.put(&quot;isExists&quot;, <b>new</b> CustomConverter(){
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>public</b> Object convert(Object existingDestinationFieldValue, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Object sourceFieldValue,
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; destinationClass, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; sourceClass) {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>return</b> sourceFieldValue != <b>null</b>;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+}
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+});
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+File source = <b>new</b> File(&quot;CustomConvertersWithIdTest.xlsx&quot;);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Mapper mapper = RulesBeanMapperFactory.<i>createMapperInstance</i>(source, converters, <b>null</b>);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p class="MsoNormal">
+The following mapping demonstrates how custom converter can be
+referenced by ID from registry of custom
+converters:
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="400">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>convertMethodABId</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>Convert method (a into b)</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+isExists
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">9</span><span class="SubtleEmphasis">. Convert method definition by converter ID</span>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

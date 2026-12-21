@@ -1,0 +1,393 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Generating a Static Wrapper
+    </title>
+
+    <script>
+var file_name="__GeneratingAStaticWrapper.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="generating_a_static_wrapper100"></a><a name="_Generating_a_Static_Wrapper"></a>Generating a Static Wrapper
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+To generate a static wrapper class, proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="1">
+
+        <p>
+Configure the Ant task file as described in <a href="__GeneratingAStaticWrapper.html#_Configuring_the_Ant">Configuring the Ant Task File</a>.
+        </p>
+
+      </li>
+      <li value="2">
+
+        <p>
+Execute the Ant task file as described in <a href="__GeneratingAStaticWrapper.html#_Executing_the_Ant">Executing the Ant Task File</a>.
+        </p>
+
+      </li>
+    </ol>
+  
+
+    <p class="MsoBodyText">
+For an example of how to use a static and dynamic wrapper, see <a href="__ExampleOfUsingAStaticAndDynamicWrapper.html#_Example_of_Using_Static and Dynamic">Example of Using Static and Dynamic Wrappers</a>.
+    </p>
+ 
+
+    <h4>
+<a name="configuring_the_ant_task_file101"></a><a name="_Configuring_the_Ant"></a><a name="_Configuring_the_Ant_Task File"></a>Configuring the Ant Task File
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+When a new OpenL Tablets project is created, it already contains an Ant task file <code>GenerateJavaWrapper.build.xml</code> located in the <code>build</code> folder. When the file is executed, it automatically creates wrapper
+Java classes for specified Excel files. The Ant task file must be
+adjusted to match contents of the specific
+project.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+For each Excel file, an individual <code>&lt;openlgen&gt;</code> section must be added between the <code>&lt;target&gt;</code> and <code>&lt;/target&gt;</code> tags.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Each <code>&lt;openlgen&gt;</code> section has a number of parameters that must be adjusted. The following
+table describes
+<code>&lt;openlgen&gt;</code> section parameters:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="672">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Parameters in the &lt;openlgen&gt; section
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="152">
+ 
+
+            <p>
+Parameter
+            </p>
+ 
+          </th> 
+          <th valign="top" width="520">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>openlName</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+OpenL configuration to be used. For OpenL Tablets, the following value must always be used:
+          </p>
+ 
+
+          <p class="Tabletext">
+<code>org.openl.xls</code>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>userHome</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Location of user defined resources relative to the current OpenL Tablets project.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>srcFile</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Reference to the Excel or Word file for which a wrapper class must be
+generated.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>targetClass</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Full name of the wrapper class to be generated.
+          </p>
+ 
+
+          <p class="Tabletext">
+OpenL Web Studio recognizes modules in projects by wrapper classes and uses their names
+in the user interface. If there are multiple wrappers with identical
+names, only one of them is recognized as a module in
+OpenL Web Studio.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>displayName</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+End user oriented title of the file that appears in OpenL Web Studio.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<code>targetSrcDir</code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Folder where the generated wrapper class must be placed.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <p class="MsoBodyText">
+The following is an example of the <code>GenerateJavaWrapper.build.xml</code> file:
+    </p>
+ 
+
+    <p class="codelines">
+&lt;project name=&quot;GenJavaWrapper&quot; default=&quot;generate&quot;
+basedir=&quot;../&quot;&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;taskdef name=&quot;openlgen&quot;
+classname=&quot;org.openl.conf.ant.JavaWrapperAntTask&quot;/&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;target name=&quot;generate&quot;&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;echo message=&quot;Generating wrapper classes...&quot;/&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;openlgen openlName=&quot;org.openl.xls&quot; userHome=&quot;.&quot; 
+    </p>
+ 
+
+    <p class="codelines">
+srcFile=&quot;rules/Rules.xls&quot;
+    </p>
+ 
+
+    <p class="codelines">
+targetClass=&quot;com.exigen.claims.RulesWrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+displayName=&quot;Rule table wrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+targetSrcDir=&quot;gen&quot;
+    </p>
+ 
+
+    <p class="codelines">
+&gt;&nbsp;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/openlgen&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;openlgen openlName=&quot;org.openl.xls&quot; userHome=&quot;.&quot; 
+    </p>
+ 
+
+    <p class="codelines">
+srcFile=&quot;rules/Data.xls&quot;
+    </p>
+ 
+
+    <p class="codelines">
+targetClass=&quot; com.exigen.claims.DataWrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+displayName=&quot;Data table wrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+targetSrcDir=&quot;gen&quot;
+    </p>
+ 
+
+    <p class="codelines">
+&gt;&nbsp;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/openlgen&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;/target&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/project&gt;
+    </p>
+ 
+
+    <h4>
+<a name="executing_the_ant_task_file102"></a><a name="_Executing_the_Ant"></a><a name="_Executing_the_Ant_Task File"></a>Executing the Ant Task File
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+To execute the Ant task file and generate wrappers, proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="3">
+
+        <p>
+In Eclipse, refresh the project.
+        </p>
+
+      </li>
+      <li value="4">
+
+        <p>
+Execute the Ant task XML file as an Ant build.
+        </p>
+
+      </li>
+      <li value="5">
+
+        <p>
+Refresh the project again so that wrapper classes are displayed in
+Eclipse.
+        </p>
+
+      </li>
+    </ol>
+   
+
+    <p class="MsoBodyText">
+Once wrappers are generated, the corresponding Excel or Word files can
+be used in the
+solution.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

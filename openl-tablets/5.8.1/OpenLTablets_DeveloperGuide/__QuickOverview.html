@@ -1,0 +1,194 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Quick Overview
+    </title>
+
+    <script>
+var file_name="__QuickOverview.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="quick_overview20"></a><a name="Quick_Overview">Quick Overview</a>
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+The snippet bellow is the example of rules project descriptor:
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">project</span>&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+<span class="GramE">&lt;!--</span>Project identifier. <span class="GramE">String value which defines project uniquely.</span> --&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">id&gt;</span>my-project-id&lt;/id&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+<span class="GramE">&lt;!--</span> Project name. --&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">name&gt;</span>Project name&lt;/name&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+<span class="GramE">&lt;!--</span> Optional. Comment string to project. --&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">comment&gt;</span>comment&lt;/comment&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+<span class="GramE">&lt;!--</span> <span class="SpellE">OpenL</span> project includes one or more rules modules.--&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">modules</span>&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">module</span>&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">name&gt;</span>MyModule1&lt;/name&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">type&gt;</span>static&lt;/type&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="SpellE">classname</span>&gt;<span class="SpellE">com.test.MyWrapper</span>&lt;/<span class="SpellE">classname</span>&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;!-- 
+    </p>
+ 
+
+    <p class="MsoNormal">
+Rules root document. Usually excel file on file system. 
+    </p>
+ 
+
+    <p class="MsoNormal">
+--&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;rules-rootpath=&quot;MyModule1.xls&quot;/&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;/module&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">module</span>&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">name&gt;</span>MyModule2&lt;/name&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="GramE">type&gt;</span><span class="SpellE">api</span>&lt;/type&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;!-- 
+    </p>
+ 
+
+    <p class="MsoNormal">
+Rules root document. Usually excel file on file system. 
+    </p>
+ 
+
+    <p class="MsoNormal">
+--&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;rules-rootpath=&quot;MyModule2.xls&quot;/&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;/module&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+&lt;/modules&gt;
+    </p>
+  
+
+    <p class="MsoNormal">
+<span class="GramE">&lt;!--</span> Project&#39;s <span class="SpellE">classpath</span> (list of all dependencies). --&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;<span class="SpellE"><span class="GramE">classpath</span></span>&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;entrypath=&quot;path1&quot;/&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;entrypath=&quot;path2&quot;/&gt;
+    </p>
+ 
+
+    <p class="MsoNormal">
+&lt;/<span class="SpellE">classpath</span>&gt;
+    </p>
+  
+
+    <p class="MsoBodyText">
+&lt;/project&gt;
+    </p>
+ <br clear="all" />
+  </body>
+</html>

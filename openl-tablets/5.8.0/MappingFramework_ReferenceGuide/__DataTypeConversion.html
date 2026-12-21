@@ -1,0 +1,120 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Data type conversion
+    </title>
+
+    <script>
+var file_name="__DataTypeConversion.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="data_type_conversion12"></a>Data type conversion
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Data type conversion is performed automatically by the mapping engine.
+Currently, supported the following types of conversions (all of them are
+bi-directional):
+    </p>
+ 
+
+    <p class="MsoNormal">
+PrimitivetoPrimitiveWrapper
+    </p>
+ 
+
+    <p class="MsoNormal">
+PrimitivetoCustomWrapper
+    </p>
+ 
+
+    <p class="MsoNormal">
+PrimitiveWrappertoPrimitiveWrapper
+    </p>
+ 
+
+    <p class="MsoNormal">
+PrimitivetoPrimitive
+    </p>
+ 
+
+    <p class="MsoNormal">
+ComplexTypetoComplexType
+    </p>
+ 
+
+    <p class="MsoNormal">
+StringtoPrimitive
+    </p>
+ 
+
+    <p class="MsoNormal">
+StringtoPrimitiveWrapper
+    </p>
+ 
+
+    <p class="MsoNormal">
+String to Complex Type if the Complex Type contains a String constructor
+    </p>
+ 
+
+    <p class="MsoNormal">
+StringtoMap
+    </p>
+ 
+
+    <p class="MsoNormal">
+CollectiontoCollection
+    </p>
+ 
+
+    <p class="MsoNormal">
+CollectiontoArray
+    </p>
+ 
+
+    <p class="MsoNormal">
+MaptoComplexType
+    </p>
+ 
+
+    <p class="MsoNormal">
+MaptoCustomMapType
+    </p>
+ 
+
+    <p class="MsoNormal">
+EnumtoEnum
+    </p>
+ 
+
+    <p class="MsoNormal">
+Each of these can be mapped to one another: java.util.Date,
+java.sql.Date, java.sql.Time, java.sql.Timestamp, java.util.Calendar,
+java.util.GregorianCalendar
+    </p>
+ 
+
+    <p class="MsoNormal">
+String to any of the supported Date/Calendar Objects.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Objects containing a toString() method that produces a long representing
+time in (ms) to any supported Date/Calendar object.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,271 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Field mapping conditions
+    </title>
+
+    <script>
+var file_name="__FieldMappingConditions.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="field_mapping_conditions20"></a>Field mapping conditions
+    </h2>
+ 
+
+    <p class="MsoNormal">
+Field mapping conditions are used to make a decision at runtime when
+field mapping should be executed and when shouldn&#146;t. When a field
+mapping condition is specified for a field A and field B combination,
+mapper will invoke it at start of field mapping flow (see
+<a href="__OverviewOfFieldMappingAlgorithm.html#_Overview_of_Field">Overview of Field Mapping Algorithm</a> section for more information).
+    </p>
+ 
+
+    <p class="MsoNormal">
+Mapping conditions can be defined in different ways. The following
+definition shows one of
+them.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="366">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="112">
+ 
+
+            <p class="MsoNormal">
+<b>conditionAB</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="112">
+ 
+
+            <p class="MsoNormal">
+<b>Map field ( a into b)</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="112">
+ 
+
+            <p class="MsoNormal">
+mapField
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">11</span><span class="SubtleEmphasis">. Field mapping condition method definition using OpenL Tablets&#146;
+method</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Parameter <b>conditionAB</b> tells to mapper that for current field pair mapping should be invoked <span class="Style1Char">mapField </span>method to make a decision. If method result is <span class="Style1Char">true </span>mapper will execute mapping rule; otherwise &#150; skip it. The
+following table is example of condition method definition using OpenL
+Tablets method table component (see
+<a href="__Links.html#_Links">OpenL Tablets documentation</a> for more information).
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="304">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="304">
+ 
+
+            <p align="center" class="MsoNormal">
+Method boolean mapField(Object src, Object dest)
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="bottom" width="304">
+ 
+
+            <p align="left" class="MsoNormal">
+return src != null;
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">12</span><span class="SubtleEmphasis">. Field mapping conditionexample</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+The following conventions are used for convert methods definition:
+    </p>
+ 
+
+    <p class="ListParagraph">
+method has to have same name as defined by <b>conditionAB</b> parameter;
+    </p>
+ 
+
+    <p class="ListParagraph">
+method has to provide 2 parameters: first has to be assignable from
+source field type, second has to be assignable form destination field
+type;
+    </p>
+ 
+
+    <p class="ListParagraph">
+method return type must be of boolean type.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Note, that condition method will not be used during reverse mapping. In
+case of need to use condition during mapping from field B into field A
+you should provide appropriate method using
+<b>conditionBA</b> parameter.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

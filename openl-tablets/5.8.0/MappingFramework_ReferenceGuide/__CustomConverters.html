@@ -1,0 +1,396 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Custom converters
+    </title>
+
+    <script>
+var file_name="__CustomConverters.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="custom_converters15"></a>Custom converters
+    </h2>
+ 
+
+    <p class="MsoNormal">
+Custom converters are used to perform custom mapping between two
+objects. When a custom converter is specified for a class A and class B
+combination, mapper will invoke the custom converter to perform the data
+mapping instead of the standard mapping
+logic.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Custom converter can be defined in different ways. The following
+definition shows the first
+one.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="407">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="152">
+ 
+
+            <p class="MsoNormal">
+<b>convertMethodAB</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="152">
+ 
+
+            <p class="MsoNormal">
+<b>Convert method ( a into b)</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="152">
+ 
+
+            <p class="MsoNormal">
+typeCdLookup
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">6</span><span class="SubtleEmphasis">. Convert method definition using OpenL Tablets&#146; method</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Parameter <b>convertMethodAB</b> tells mapper that should be used <span class="Style1Char">typeCdLookup </span>convert method for current field pair. The following table is our
+convert method which is defined using OpenL Tablets rules table
+component (see
+<a href="__Links.html#_Links">OpenL Tablets documentation</a> for more information).
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="381">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="2" nowrap valign="bottom" width="381">
+ 
+
+            <p align="center" class="MsoNormal">
+Rules String typeCdLookup(String key, String dest)
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+<b>C1</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+<b>RET</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+key
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ &nbsp; 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+String
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ &nbsp; 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+Codes
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+Values
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+HOME
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+03
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+CO
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+06
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ 
+
+            <p align="left" class="MsoNormal">
+TE
+            </p>
+ 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+04
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="bottom" width="61">
+ &nbsp; 
+          </td> 
+          <td nowrap valign="bottom" width="320">
+ 
+
+            <p align="left" class="MsoNormal">
+=error (&quot;No PolicyTypeCd lookup for key &quot; + key); &quot;&quot;
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">7</span><span class="SubtleEmphasis">. Custom converter definition using OpenL Tablets component</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+The following conventions are used for convert methods defition:
+    </p>
+ 
+
+    <p class="ListParagraph">
+method has to have same name as defined by <b>convertMethodAB</b>parameter;
+    </p>
+ 
+
+    <p class="ListParagraph">
+method has to provide 2 parameters: first has to be assignable from
+source field type, second has to be assignable from destination field
+type;
+    </p>
+ 
+
+    <p class="ListParagraph">
+the destination field should be assignable from method return type.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Note, that convert method cannot be used during reverse mapping. In case
+of need to map from field B into field A you should provide appropriate
+convert method using
+<b>convertMethodBA</b> parameter.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

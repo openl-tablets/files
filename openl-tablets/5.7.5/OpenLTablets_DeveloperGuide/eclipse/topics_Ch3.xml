@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Chapter 2: OpenL Tablets Rules Projects">
+<topic label="Rules project descriptor" href="__RulesProjectDescriptor.html"><topic label="Quick Overview" href="__QuickOverview.html"></topic>
+<topic label="Descriptor Elements" href="__DescriptorElements.html"></topic>
+</topic>
+<topic label="Project resolving" href="__ProjectResolving.html"></topic>
+<topic label="How to start with OpenL Rules Project" href="__HowToStartWithOpenLRulesProject.html"><topic label="Create project using Maven archetype" href="__CreateProjectUsingMavenArchetype.html"></topic>
+<topic label="Edit rules" href="__EditRules.html"></topic>
+<topic label="Generating a Wrapper" href="__GeneratingAWrapper.html"></topic>
+</topic>
+<topic label="Customizing Table Properties" href="__CustomizingTableProperties.html"></topic>
+<topic label="Module Dependencies" href="__ModuleDependencies.html"></topic>
+</toc>

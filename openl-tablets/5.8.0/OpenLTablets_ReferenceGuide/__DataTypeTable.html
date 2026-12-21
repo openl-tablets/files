@@ -1,0 +1,298 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Data Type Table
+    </title>
+
+    <script>
+var file_name="__DataTypeTable.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="data_type_table54"></a><a name="_Data_Type_Table"></a><a name="_////Data_Type_Table"></a>Data Type Table
+    </h3>
+ 
+    <h5>
+<a name="description55"></a>Description
+    </h5> 
+
+    <p class="MsoBodyText">
+A <b>data type table</b> defines an OpenL Tablets data carrier. Using data types inside the OpenL Tablets rules is recommended, since using data types created in OpenL Tablets table from Java code is limited in the current implementation. For Java
+code, the preferable method is to use Java or Vocabulary type. For
+information on how this is done, see
+<a href="__DataTable.html#_Data_Table">Data Table</a>.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following is an example of a data type table defining a data type
+called
+Person:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/SMPUserimage040.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 20: Data type table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The first row is the header containing the keyword &#39;Datatype&#39;
+followed by the name of the data type. Every row, beginning with the
+second one, represents one property of the data type. The first column
+contains property types; the second column contains corresponding
+property
+names.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+There is an optional 3<sup>rd</sup> column, that defines default values for fields. The following example
+extends the type Person with default values for some
+fields:
+    </p>
+ 
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/SMPUserimage042.jpg" />
+    </div>
+ 
+
+    <p class="caption">
+Figure <span class="msoIns">21</span><span class="msoDel"></span>1: Data type table with default values
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Fields &#145;gender&#146; and &#145;male&#146; will have the given
+values for all newly created instances, if other values won`t be
+provided.
+    </p>
+ 
+    <h5>
+<a name="how_openl_handles_datatypes_inside56"></a>How OpenL handles Datatypes inside
+    </h5> 
+
+    <p class="MsoBodyText">
+Datatypes tables are being processed second after <a href="__PropertiesTable.html#_Properties_Table">Properties Table</a> it is done to build a domain model that is used in rules.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<b>Datatype header format:</b>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<span class="error">[Datatype &lt;typename&gt;]</span> or <span class="error">[Datatype &lt;typename&gt; extends &lt;parentTypeName&gt;]</span> or <span class="error">[Datatype &lt;typename&gt; &lt;aliastype&gt;]</span>
+    </p>
+ 
+    <h5>
+<a name="datatype_lifecycle57"></a>Datatype lifecycle
+    </h5> 
+
+    <p class="aCxSpFirst">
+1.Define datatype table in Excel
+    </p>
+ 
+
+    <p class="aCxSpMiddle">
+2.At runtime for each datatype, java class is being generated (see <a href="__DataTypeTable.html#_Byte_code_generation">Byte code generation at runtime</a>)
+    </p>
+ 
+
+    <p class="aCxSpLast">
+3.If it was used the <a href="__GeneratingAStaticWrapper.html#_Generating_a_Static_Wrapper">Generating a Static Wrapper</a> and the goal &#145;generate datatypes&#146; was called, the appropriate
+java files will be added to classpath (see
+<a href="__DataTypeTable.html#_Java_files_generation">Java files generation</a>)
+    </p>
+ 
+    <h5>
+<a name="inheritance_in_datatypes58"></a>Inheritance in Datatypes
+    </h5> 
+
+    <p class="MsoBodyText">
+There is possibility to inherit one datatype from another in OpenL Tablets. New datatype that inherits another will have access to all fields
+defined in parent datatype. If child datatype contains fields that
+defined in parent you will get warnings or errors (if field declared
+with different types in child and
+parent).
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Also constructor with all fields of child datatype will contains all
+fields from parent fields and
+<i>toString</i>, <i>equals</i> and <i>hashCode</i> methods will use all fields form parent datatype.
+    </p>
+ 
+    <h5>
+<a name="byte_code_generation_at_runtime59"></a><a name="_Byte_code_generation"></a>Byte code generation at runtime
+    </h5> 
+
+    <p class="MsoBodyText">
+At runtime, when Openl engine instance is being built, for each datatype
+component java byte code is being generated in case there are no
+previously generated java files on classpath (see
+<a href="__DataTypeTable.html#_Java_files_generation">Java files generation</a>) it represents simple java bean for this datatype. This byte code is
+being loaded to classloader so the object of type
+<code>Class&lt;?&gt;</code> can be accessible. Using this object through reflections new instances
+are being created and fields of datatypes are being initialized (see
+<code>DatatypeOpenClass</code> and <code>DatatypeOpenField</code> classes). Remember! If you have previously generated java files for your datatypes on
+classpath, they will be used at runtime. And it doesn`t matter that you
+have made any changes in Excel. To apply these changes, remove java
+files and run
+<a href="__GeneratingAStaticWrapper.html#_Generating_a_Static_Wrapper">Generating a Static Wrapper</a>.
+    </p>
+ 
+    <h5>
+<a name="java_files_generation60"></a><a name="_Java_files_generation"></a>Java files generation
+    </h5> 
+
+    <p class="MsoBodyText">
+As generation of datatypes is performed on runtime and users can`t
+access this classes in their code, so to the
+<code>JavaWrapperAntTask</code> was added a goal &quot;generate datatypes&quot;. It adds the
+possibility of generation java files and putting it to the file system.
+So users can use this types in their
+code<code>.</code>
+    </p>
+ 
+    <h5>
+<a name="access_datatype_at_runtime_and_after_building_openl_wrapper61"></a>Access datatype at runtime and after building OpenL wrapper
+    </h5> 
+
+    <p class="MsoNormal">
+After parsing, each datatype is put to compilation context, so it will
+be accessible for rules during binding. Also all datatypes are placed to
+<code>IOpenClass</code> of whole module and will be accessible from <code>CompiledOpenClass#getTypes</code> when Openl wrapper will be generated.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Each <code>TableSyntaxNode</code> that is of type <i>xls.datatype</i> contains an object of datatype as its member.
+    </p>
+  
+    <h5>
+<a name="working_with_datatype_arrays_from_rules62"></a>Working with Datatype arrays from rules
+    </h5> 
+
+    <p class="MsoNormal">
+There are 2 possibilities to work with Datatype arrays from rules:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+<b>by numeric index, starting from 0 </b>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+In this case by call <code>drivers[5]</code> you will get the 6<span class="msoIns">th</span> element of the Datatype array.
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<b>by user defined index</b>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+Second case is a little more complicated. First field of datatype is
+considered to be the user defined index. For example if we have a
+Datatype Driver with first String field name, we can create
+a<a href="__DataTable.html#_Data_Table">Data Table</a>, initializing two instances of Driver with names: John and David. <span class="msoDel"></span><span class="msoIns">Then </span>in rules we can call the instance we need by <code>drivers[&#147;David&#148;]</code>. You can use all Java types (including primitives) and Datatypes for
+your indexes. When the first field of Datatype is of int type called id,
+to call the instance from array, wrap it with quotes: e.g.
+<code>drivers[&#147;7&#148;]</code>, in this case you won`t get the 8<span class="msoIns">th</span> element in the array, but the Driver with id equals to 7.
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<b>by conditional index</b>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+Another case is to use conditions that will consider which element (or
+elements) should be selected. All fields of type can be used in
+conditions. For example if we have a Datatype Driver with fields name
+(of type String), age (of type int),
+<span class="hps">etc and we need to select</span>all drivers <span class="hps">named</span><span class="shorttext"></span><span class="hps">John</span><span class="shorttext"></span><span class="hps">aged under 20. Th<span class="msoIns">e</span><span class="msoDel"></span>n</span> we can use condition index like <code>arrayOfDrivers[@ name == &#147;John&#148; and age&lt; 20]</code>. There are two different ways to use condition indexes:
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">&sect;</span><b>Condition index that returns the first element </b><span class="hps"><b>satisfying the condition.</b></span>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">Returns the first matching element or </span><code>null</code><span class="hps"> if there is no such element.</span>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">Syntax: </span><code>array[!@ &lt;condition&gt;]</code><span class="hps"> or </span><code>array[select first having &lt;condition&gt;]</code><span class="hps">.Example: </span><code>arrayOfDrivers[select first having name == &#147;John&#148; and age&lt; 20]</code><span class="hps"></span>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">&sect;</span><b>Condition index that returns all elements </b><span class="hps"><b>satisfying the condition.</b></span>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">Returns the array of matching elements or empty array if there are no
+such
+elements.</span>
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+<span class="hps">Syntax: </span><code>array[@ &lt;condition&gt;]</code><span class="hps"> or </span><code>array [select all having &lt;condition&gt;]</code><span class="hps">.Example: </span><code>arrayOfDrivers[@ numAccidents &gt; 3]</code>
+        </p>
+
+      </li>
+    </ul>
+            <br clear="all" />
+  </body>
+</html>

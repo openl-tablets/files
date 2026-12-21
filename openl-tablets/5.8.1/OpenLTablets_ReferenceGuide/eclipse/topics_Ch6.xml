@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Appendix A: BEX Language Overview">
+<topic label="Introduction to BEX" href="__IntroductionToBEX.html"></topic>
+<topic label="Keywords" href="__Keywords.html"></topic>
+<topic label="Simplifying Expressions" href="__SimplifyingExpressions.html"><topic label="Notation of Explanatory Variables" href="__NotationOfExplanatoryVariables.html"></topic>
+<topic label="Uniqueness of Scope" href="__UniquenessOfScope.html"></topic>
+</topic>
+</toc>

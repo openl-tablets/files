@@ -1,0 +1,130 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+OpenL Grammars
+    </title>
+
+    <script>
+var file_name="__OpenLGrammars.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="openl_grammars88"></a>OpenL Grammars
+    </h3>
+ 
+
+    <p class="MsoNormal">
+When OpenL parser parses an OpenL expression it produces a Syntax Tree.
+Each Tree Node has a node type, a literal value, a reference to the
+source code for displaying errors and debugging, and also may contain
+children nodes. This is similar to what other parsers do, with one
+notable exception - the OpenL Grammar is not hard-coded, it can be
+configured, and different can be used. Having said this, we also must
+admit that for all the practical purposes, as of today, we distribute
+only the following grammars implemented in OpenL:
+<b>org.openl.j</b> - based on &quot;classic&quot; Java 1.3 grammar (no templates and
+exception handling) and
+<b>org.openl.bex</b> - which is basically org.openl.j grammar with &quot;business natural
+language&quot; extensions. The latter is used by default in OpenL
+Tablets business rules product.
+
+    </p>
+ 
+
+    <p>
+We also have experimental <b>org.openl.n3 grammar</b> and we may add <b>org.openl.sql</b> grammar in the future. 
+    </p>
+ 
+
+    <p>
+The Syntax Tree produced by the <b>org.openl.j</b> grammar for the expression we started with will look like this:
+    </p>
+ 
+    <pre>
+<code><b>&lt;</b></code>
+    </pre>
+    <pre>
+<code>/ \</code>
+    </pre>
+    <pre>
+<code><b>.25</b></code>
+    </pre>
+    <pre>
+<code>/ \</code>
+    </pre>
+    <pre>
+<code><b>driverage</b></code>
+    </pre>
+    <pre>
+
+    </pre> 
+
+    <p class="MsoNormal">
+The node types of the nodes are 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>op.binary.lt</b> for &#39;&lt;&#39; 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>literal.integer</b> for &#39;25&#39; 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>chain</b> for &#39;.&#39; 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>identifier</b> for &#39;driver&#39; 
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>identifier</b> for &#39;age&#39; 
+    </p>
+ 
+
+    <p>
+Node type names are significant, as we will see later, but at this point
+they look rather like random names.
+
+    </p>
+ 
+
+    <p>
+NOTE. It is also important to recognize that the Grammar we use in
+org.openl.j is similar not only to Java but to any other language in
+C/C++/Java/C# family. This makes OpenL easily learned and accepted by
+the huge pool of available Java/Cxx programmers and adds to it&#39;s
+strength. The proliferation of new languages like Ruby, Groovy, multiple
+proprietary languages used in different Business Rules Engines, CEP
+Engines etc., introduced not only the new semantics to the programming
+community, but also a bunch of new grammars that make the acceptance of
+the new technologies much harder.
+
+    </p>
+ 
+
+    <p>
+We at OpenL work day and night to stay as close to the Java syntax as
+possible to make sure that the &quot;entities would not be multiplied
+beyond necessity&quot;. Let&#39;s keep the world&#39;s linguistic
+entropy down, folks.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

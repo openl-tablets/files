@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<!-- ============================================================================= -->
+<!-- Define the top level topics                                                   -->
+<!-- ============================================================================= -->
+
+<toc label="Exigen Application Guide">
+  
+          <topic label="Preface" href="__Preface.html">
+		<link toc="topics_Ch1.xml" />
+          </topic>
+        
+          <topic label="Chapter 1: Introducing OpenL Tablets" href="__IntroducingOpenLTablets.html">
+		<link toc="topics_Ch2.xml" />
+          </topic>
+        
+          <topic label="Chapter 2: OpenL Tablets Rules Projects" href="__OpenLTabletsRulesProjects.html">
+		<link toc="topics_Ch3.xml" />
+          </topic>
+        
+          <topic label="Index" href="__Index.html">
+		<link toc="topics_Ch4.xml" />
+          </topic>
+        
+</toc>

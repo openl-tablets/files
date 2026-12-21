@@ -1,0 +1,130 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Operators
+    </title>
+
+    <script>
+var file_name="__Operators.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="operators92"></a><a name="_Operators"></a>Operators
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Operators are just another methods with priorities defined by the
+Grammar. OpenL has 2 major types of operators: unary and binary. In
+addition, there are other operator types used in special cases. Here is
+a complete list of OpenL operators used in
+<b>org.openl.j</b> Grammar - the one that is used by default in OpenL Tablets product. 
+    </p>
+ 
+
+    <p>
+When we say that OpenL has a modular structure, we not only refer to the
+fact that OpenL has configurable, high-level separate components like
+Parser and Binder, it as also, that each node type can have it&#39;s own
+NodeBinder. At the same time, we can assign the single NodeBinder to a
+group of operators, like we do in the case of the prefix
+<b>op.binary</b>. 
+    </p>
+ 
+
+    <p>
+<b>NOTE</b>: (op.binary.or &#39;||&#39; and op.binary.and &#39;&amp;&amp;&#39; have
+separate NodeBinders to provide short-circuiting for boolean operands).
+For all other binary operators OpenL uses a simple algorithm, based on
+the operator&#39;s node type name. For example, if the node type is
+&#39;op.binary.add&#39;, the algorithm looks for the method named
+&#39;add()&#39; in the following order:
+
+    </p>
+ 
+
+    <ul type="disc">
+ 
+      <li class="MsoNormal">
+Tx add(T1 p1, T2 p2) in the namespace org.openl.operators in the
+BindingContext
+
+      </li> 
+      <li class="MsoNormal">
+public Tx T1.add(T2 p2) in T1 
+      </li> 
+      <li class="MsoNormal">
+static public Tx T1.add(T1 p1, T2 p2) in T1 
+      </li> 
+      <li class="MsoNormal">
+static public Tx T2.add(T1 p1, T2 p2) in T2 
+      </li> 
+    </ul>
+ 
+
+    <p>
+The found method is then being executed in the runtime. So, if you need
+to override binary operator t1 OP t2 (where t1, t2 are objects of
+classes T1, T2 ), you need to do the following steps:
+
+    </p>
+ 
+
+    <ol start="1" type="1">
+ 
+      <li class="MsoNormal">
+Check the <span class="MsoHyperlink"><a href="__TheListOfOrgOpenlJOperators.html#_The_List_of_org.openl.j Operators">Operators Table</a></span> and find the operator&#39;s type name. 
+      </li> 
+      <li class="MsoNormal">
+The last part of the type name will give you the name of the method that
+you need to implement
+
+      </li> 
+      <li class="MsoNormal">
+Now you have the following options for implementing operators: 
+      </li> 
+
+      <ul type="circle">
+ 
+        <li class="MsoNormal">
+put it into some class YourCustomOperators as the static method and
+register the class as the library in org.openl.operators namespace (see
+OpenLBuilder code for more details).
+
+        </li> 
+        <li class="MsoNormal">
+implement as method in T1: public Tx name(T2 p2) 
+        </li> 
+        <li class="MsoNormal">
+implement as method in T1: static public Tx name(T1 p1,T2 p2) 
+        </li> 
+        <li class="MsoNormal">
+implement as method in T2: static public Tx name(T1 p1,T2 p2) 
+        </li> 
+      </ul>
+ 
+    </ol>
+ 
+
+    <p>
+Usually, if T1 and T2 are different, you need to define both OP(T1, T2)
+and OP(T2, T1), unless you can rely on autocast() operator or Binary
+Operators&#39; Semantic Map. Autocast can help you skip implementation
+when you already have an operator implemented for the autocasted type.
+For example, if you have OP(T1, double), you don&#39;t have to implement
+OP(T1, int), because int is autocasted to double. You may incur some
+performance penalty by doing this though. Binary Operator Semantic Map
+is described next.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

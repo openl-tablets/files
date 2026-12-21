@@ -1,0 +1,80 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Context, Variables and Types
+    </title>
+
+    <script>
+var file_name="__ContextVariablesAndTypes.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="context_variables_and_types88"></a>Context, Variables and Types
+    </h3>
+ 
+
+    <p class="MsoNormal">
+After the Syntax Tree had been created, the next stage of the
+compilation process, or Binding, binds syntax nodes to it&#39;s semantic
+definitions. At this stage, OpenL uses specific Binders for each node
+type. The modular structure of OpenL allows to define custom Binders for
+each node type. Once syntax node had been bound into Bound Node, it has
+been assigned a type, making the process type-safe.
+
+    </p>
+ 
+
+    <p>
+Most of the time, the standard Java approach is used to assign type to
+the variable - it should be defined somewhere in the context of the
+OpenL framework. Typical examples include:
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+Method parameter 
+    </p>
+ 
+
+    <p class="MsoNormal">
+Local Variable 
+    </p>
+ 
+
+    <p class="MsoNormal">
+Member of surrounding class (in case of OpenL it is usually the
+implementation of IOpenClass called Module)
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+External types accessed as static, mostly Java classes that are imported
+into OpenL
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+<b>Fields and Methods in binding context - this is a feature that does not
+exist in Java; OpenL allows programmatically add custom types, fields
+and methods into Binding Context; for different examples of how it could
+be done you need to take a good look at the source code of OpenLBuilder
+classes in different packages. For example, org.openl.j automatically
+imports all the classes from the java.util in addition to the standard
+java.lang package. Since version 5.1.1 java.math is also being imported
+automatically
+</b>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

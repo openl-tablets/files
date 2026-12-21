@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Mappings">
+<topic label="Rules file format" href="__RulesFileFormat.html"></topic>
+<topic label="Basic property mapping" href="__BasicPropertyMapping.html"><topic label="Simple property mapping" href="__SimplePropertyMapping.html"></topic>
+<topic label="Implicit property mapping" href="__ImplicitPropertyMapping.html"></topic>
+<topic label="Recursive mapping" href="__RecursiveMapping.html"></topic>
+<topic label="Data type conversion" href="__DataTypeConversion.html"></topic>
+<topic label="String to Date conversion" href="__StringToDateConversion.html"></topic>
+</topic>
+<topic label="One way mapping" href="__OneWayMapping.html"></topic>
+<topic label="Custom converters" href="__CustomConverters.html"><topic label="Static Java Method as Custom Converter" href="__StaticJavaMethodAsCustomConverter.html"></topic>
+<topic label="Custom Converter Class" href="__CustomConverterClass.html"></topic>
+<topic label="Class Level Custom Converter" href="__ClassLevelCustomConverter.html"></topic>
+<topic label="Custom Converter Search Algorithm" href="__CustomConverterSearchAlgorithm.html"></topic>
+</topic>
+<topic label="Field mapping conditions" href="__FieldMappingConditions.html"><topic label="Static Java Method as Condition" href="__StaticJavaMethodAsCondition.html"></topic>
+<topic label="Condition Class" href="__ConditionClass.html"></topic>
+<topic label="Conditions Search Algorithm" href="__ConditionsSearchAlgorithm.html"></topic>
+</topic>
+<topic label="Default values" href="__DefaultValues.html"></topic>
+<topic label="Empty source mapping" href="__EmptySourceMapping.html"></topic>
+<topic label="Multi source mapping" href="__MultiSourceMapping.html"></topic>
+<topic label="Index mapping" href="__IndexMapping.html"><topic label="Simple index" href="__SimpleIndex.html"></topic>
+<topic label="Mapping to the end of collection" href="__MappingToTheEndOfCollection.html"></topic>
+<topic label="Expression index" href="__ExpressionIndex.html"></topic>
+</topic>
+<topic label="Collection item discriminator" href="__CollectionItemDiscriminator.html"></topic>
+<topic label="Deep mapping" href="__DeepMapping.html"><topic label="Field type" href="__FieldType.html"></topic>
+<topic label="Type hints" href="__TypeHints.html"></topic>
+</topic>
+<topic label="Configuration" href="__Configuration.html"></topic>
+<topic label="Configuration Priority" href="__ConfigurationPriority.html"></topic>
+<topic label="Custom bean factories" href="__CustomBeanFactories.html"></topic>
+<topic label="Create method" href="__CreateMethod.html"></topic>
+<topic label="Mapping inheritance" href="__MappingInheritance.html"><topic label="Overriding" href="__Overriding.html"></topic>
+</topic>
+<topic label="Context based mapping" href="__ContextBasedMapping.html"><topic label="Mapping parameters" href="__MappingParameters.html"></topic>
+<topic label="Mapping ID" href="__MappingID.html"></topic>
+</topic>
+</toc>

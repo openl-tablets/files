@@ -1,0 +1,160 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Table Properties
+    </title>
+
+    <script>
+var file_name="__TableProperties.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="table_properties19"></a><a name="_Table_Properties"></a>Table Properties
+    </h2>
+ 
+
+    <p class="MsoBodyText">
+For all table types, except for <a href="__PropertiesTable.html#_Properties_Table">Properties Table</a>, <a href="__ConfigurationTable.html#_Configuration_Table">Configuration Table</a> and <b>other</b> tables (that are not OpenL tables), properties can be defined
+containing information about the table. The properties list is
+predefined and all values are expected to be of corresponding types. The
+exact list of available properties can vary between installations
+depending on
+OpenL Tablets configuration.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Properties are defined in the section of the table which goes in the
+next row (usually the second one) after the table
+<b>header</b> and before other table contents. The properties section is optional and
+can miss in the table. The first cell in the properties row contains
+keyword
+&#147;<b>properties</b>&#148; and is merged across all cells in column if more than 1 property
+is defined. The number of rows in properties section is equal to number
+of properties defined for the table. Each row in properties section
+contains pair property name and its value in consecutive cells
+(2<sup>nd</sup> and 3<sup>rd</sup> columns).
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/SMPUserimage011.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 4: Table properties example
+    </p>
+ 
+
+    <h4>
+<a name="category_and_module_level_properties20"></a>Category and Module Level Properties
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Table properties can be defined not only for each table separately, but
+for all tables in some category or whole module. Separate
+<a href="__PropertiesTable.html#_Properties_Table">Properties Table</a> is created to define such properties. Only properties allowed to be
+inherited from category and/or module level can be defined in this
+table. Some properties can be defined only inside table, e.g.
+&#147;name.&#148;
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Properties defined at category or module level can be overridden in
+table. The priority of property values is
+following:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+1.Table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+2.Category
+    </p>
+ 
+
+    <p class="MsoBodyText">
+3.Module
+    </p>
+ 
+
+    <p class="MsoBodyText">
+4.Default value
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<i>Notice: OpenL Tablets engine allows changing property values from application code when
+loading rules.
+</i>
+    </p>
+ 
+
+    <h4>
+<a name="default_value21"></a>Default Value
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Some properties can have default value. The value is predefined and can
+be changed only in
+OpenL Tablets configuration. The default value is used if no property value is
+defined in the table or in Property
+table.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+There is no property value definition inside rules file for the default
+value.
+    </p>
+ 
+
+    <h4>
+<a name="system_properties22"></a>System Properties
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Some properties can have system value which is set by OpenL tool or
+engine. Currently there are no properties set by Engine. There are
+properties updated by
+OpenL Web Studio (refer to <i>OpenL Web Studio User&#39;s Guide</i>).
+    </p>
+ 
+
+    <h4>
+<a name="properties_for_particular_table_type23"></a>Properties for Particular Table Type
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+There are properties defined to be used just for particular types of
+tables. It means that they make sense just for tables with special type
+and can be defined only for
+them.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets Engine checks applicability of properties and will produce error if
+property value is defined for table not intended to contain the
+property.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

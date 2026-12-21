@@ -1,0 +1,213 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Mapping to the end of collection
+    </title>
+
+    <script>
+var file_name="__MappingToTheEndOfCollection.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="mapping_to_the_end_of_collection29"></a>Mapping to the end of collection
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Mapping to the end of collection is a special case of simple index and
+it&#146;s defined as &#147;0&#148; index. It can be used when you need
+to map source data into destination element and append destination
+element to collection. Note that &#147;0&#148; is not index of last
+element. Mapping processor will create new element, map data into
+element and append it to the end of collection if this type of index
+value is
+used.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="4" nowrap valign="top" width="313">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="91">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="91">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="91">
+ 
+
+            <p align="left" class="MsoNormal">
+anArrayField[1]
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+destField[0]
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="91">
+ 
+
+            <p align="left" class="MsoNormal">
+anArrayField[2]
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+destField[0]
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">20</span><span class="SubtleEmphasis">. Mapping to the end of collection</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Index of real element is calculated by mapping processor every time when
+&#147;0&#148; index appears. This type of index cannot be used for deep
+mapping definition because index value is changed at runtime. If
+it&#146;s used in deep mapping an exception will be thrown. Also you
+should not use it for source field path definition because in this case
+mapper always returns
+<span class="Style1Char">null</span> value.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

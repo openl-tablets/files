@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<!-- ============================================================================= -->
+<!-- Define the top level topics                                                   -->
+<!-- ============================================================================= -->
+
+<toc label="Exigen Application Guide">
+  
+          <topic label="Table of Contents" href="__TableOfContents.html">
+		<link toc="topics_Ch1.xml" />
+          </topic>
+        
+          <topic label=" Introduction" href="__Introduction.html">
+		<link toc="topics_Ch2.xml" />
+          </topic>
+        
+          <topic label="Links" href="__Links.html">
+		<link toc="topics_Ch3.xml" />
+          </topic>
+        
+          <topic label="Getting started" href="__GettingStarted.html">
+		<link toc="topics_Ch4.xml" />
+          </topic>
+        
+          <topic label="Overview of Field Mapping Algorithm" href="__OverviewOfFieldMappingAlgorithm.html">
+		<link toc="topics_Ch5.xml" />
+          </topic>
+        
+          <topic label="Mappings" href="__Mappings.html">
+		<link toc="topics_Ch6.xml" />
+          </topic>
+        
+          <topic label="Appendix A. Mapping bean fields" href="__MappingBeanFields.html">
+		<link toc="topics_Ch7.xml" />
+          </topic>
+        
+          <topic label="Appendix B. ClassMappingConfiguration bean fields" href="__ClassMappingConfigurationBeanFields.html">
+		<link toc="topics_Ch8.xml" />
+          </topic>
+        
+          <topic label="Appendix C. GlobalConfiguration bean fields" href="__GlobalConfigurationBeanFields.html">
+		<link toc="topics_Ch9.xml" />
+          </topic>
+        
+          <topic label="Appendix D. Converter bean fields" href="__ConverterBeanFields.html">
+		<link toc="topics_Ch10.xml" />
+          </topic>
+        
+          <topic label="Appendix E. Date and Time format" href="__DateAndTimeFormat.html">
+		<link toc="topics_Ch11.xml" />
+          </topic>
+        
+</toc>

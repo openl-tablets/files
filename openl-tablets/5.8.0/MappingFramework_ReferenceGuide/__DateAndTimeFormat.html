@@ -1,0 +1,999 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Appendix E. Date and Time format
+    </title>
+
+    <script>
+var file_name="__DateAndTimeFormat.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h1>
+<a name="appendix_e_date_and_time_format48"></a>Appendix E. Date and Time format
+    </h1>
+ 
+
+    <p class="MsoNormal">
+Mapping framework uses <a href="http://download.oracle.com/javase/1.5.0/docs/api/java/text/SimpleDateFormat.html">java.text.SimpleDateFormat</a>class to work with dates.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Date and time formats are specified by <i>date and time pattern</i> strings. Within date and time pattern strings, unquoted letters from
+&#39;A&#39; to &#39;Z&#39; and from &#39;a&#39; to &#39;z&#39; are
+interpreted as pattern letters representing the components of a date or
+time string. Text can be quoted using single quotes (&#39;) to avoid
+interpretation. &#39;&#39;represents a single quote. All other
+characters are not interpreted; they&#39;re simply copied into the
+output string during formatting or matched against the input string
+during parsing.
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+The following pattern letters are defined (all other characters from
+&#39;A&#39; to &#39;Z&#39; and from &#39;a&#39; to &#39;z&#39; are
+reserved):
+
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Letter</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Date</b><b>or</b><b>Time</b><b>Component</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Presentation</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Examples</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+G 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Eradesignator
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#text">Text</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+AD 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+y 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Year
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#year">Year</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+1996; 96 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+M 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Monthinyear
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#month">Month</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+July; Jul; 07 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+w 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Weekinyear
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+27 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+W 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Weekinmonth
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+2 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+D 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Dayinyear
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+189 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+d 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Dayinmonth
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+10 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+F 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Day of week in month 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+2 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+E 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Dayinweek
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#text">Text</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Tuesday; Tue
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+a 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Am/pmmarker
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#text">Text</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+PM 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+H 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Hourinday (0-23) 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+0 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+k 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Hourinday (1-24) 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+24 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+K 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Hourinam/pm (0-11) 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+0 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+h 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Hourinam/pm (1-12) 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+12 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+m 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Minuteinhour
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+30 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+s 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Secondinminute
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+55 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+S 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Millisecond
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#number">Number</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+978 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+z 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Timezone
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#timezone">Generaltimezone</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Pacific Standard Time; PST; GMT-08:00 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Z 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+Timezone
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<a href="http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html#rfc822timezone">RFC 822 timezone</a>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+-0800 
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">42</span><span class="SubtleEmphasis">.Letter patterns</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Pattern letters are usually repeated, as their number determines the
+exact presentation:
+
+    </p>
+ 
+
+    <ul type="disc">
+ 
+      <li class="MsoNormal">
+<a name="text"><b>Text:</b></a> For formatting, if the number of pattern letters is 4 or more, the full
+form is used; otherwise a short or abbreviated form is used if
+available. For parsing, both forms are accepted, independent of the
+number of pattern letters.
+
+      </li> 
+      <li class="MsoNormal">
+<a name="number"><b>Number:</b></a> For formatting, the number of pattern letters is the minimum number of
+digits, and shorter numbers are zero-padded to this amount. For parsing,
+the number of pattern letters is ignored unless it&#39;s needed to
+separate two adjacent fields.
+
+      </li> 
+      <li class="MsoNormal">
+<a name="year"><b>Year:</b></a> For formatting, if the number of pattern letters is 2, the year is
+truncated to 2 digits; otherwise it is interpreted as number.
+
+      </li> 
+    </ul>
+ 
+
+    <p class="MsoNormal">
+For parsing, if the number of pattern letters is more than 2, the year
+is interpreted literally, regardless of the number of digits. So using
+the pattern &quot;MM/dd/yyyy&quot;, &quot;01/11/12&quot; parses to Jan
+11, 12 A.D.
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+The following examples show how date and time patterns are interpreted
+in the U.S. locale. The given date and time are 2001-07-04 12:08:56
+local time in the U.S. Pacific Time time zone.
+
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Date</b><b>and</b><b>Time</b><b>Pattern</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Result</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;yyyy.MM.dd G &#39;at&#39; HH:mm:ss z&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+2001.07.04 AD at 12:08:56 PDT 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;EEE, MMM d, &#39;&#39;yy&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+Wed, Jul 4, &#39;01 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;h:mm a&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+12:08 PM 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;hh &#39;o&#39;&#39;clock&#39; a, zzzz&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+12 o&#39;clock PM, Pacific Daylight Time 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;K:mm a, z&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+0:08 PM, PDT 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;yyyyy.MMMMM.dd GGG hh:mmaaa&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+02001.July.04 AD 12:08 PM 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;EEE, dMMMyyyyHH:mm:ssZ&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+Wed, 4 Jul 2001 12:08:56 -0700 
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+&quot;yyMMddHHmmssZ&quot; 
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+010704120856-0700
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">43</span><span class="SubtleEmphasis">.Patterns usage examples</span>
+    </p>
+  <br clear="all" />
+  </body>
+</html>

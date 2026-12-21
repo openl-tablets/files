@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Chapter 4: Working With Projects">
+<topic label="Project Structure" href="__ProjectStructure.html"></topic>
+<topic label="Creating a Project" href="__CreatingAProject.html"></topic>
+<topic label="Generating a Wrapper" href="__GeneratingAWrapper.html"><topic label="Generating a Dynamic Wrapper" href="__GeneratingADynamicWrapper.html"></topic>
+<topic label="Using a Dynamic Wrapper in the Run-time Context" href="__UsingADynamicWrapperInTheRunTimeContext.html"></topic>
+<topic label="Generating a Static Wrapper" href="__GeneratingAStaticWrapper.html"></topic>
+<topic label="Example of Using a Static and Dynamic Wrapper" href="__ExampleOfUsingAStaticAndDynamicWrapper.html"></topic>
+</topic>
+<topic label="Rules Runtime Context" href="__RulesRuntimeContext.html"><topic label="Description" href="__Description.html"></topic>
+<topic label="Using Rules Runtime Context in java code" href="__UsingRulesRuntimeContextInJavaCode.html"></topic>
+</topic>
+<topic label="Validation for Tables" href="__ValidationForTables.html"><topic label="Description" href="__Descriptio1.html"></topic>
+<topic label="Validators" href="__Validators.html"></topic>
+</topic>
+<topic label="Module dependencies" href="__ModuleDependencies.html"><topic label="Description" href="__Descriptio2.html"></topic>
+<topic label="Glossary" href="__Glossary.html"></topic>
+<topic label="Functionality description" href="__FunctionalityDescription.html"></topic>
+<topic label="Components behavior" href="__ComponentsBehavior.html"></topic>
+</topic>
+</toc>

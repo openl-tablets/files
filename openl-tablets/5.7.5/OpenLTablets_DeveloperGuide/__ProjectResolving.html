@@ -1,0 +1,98 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Project resolving
+    </title>
+
+    <script>
+var file_name="__ProjectResolving.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="project_resolving25"></a><a name="_Project_resolving"></a>Project resolving
+    </h2>
+ 
+
+    <p class="MsoBodyText">
+There is <i>RulesProjectResolver</i>that resolves all OpenL projects inside the workspace, Resolver just
+list all folders in workspace and tries to detected OpenL project by
+some predefined strategy. Most easy
+wayto init <i>RulesProjectResolver</i>is to use static method <i>loadProjectResolverFromClassPath() that will use <b>project-resolver-beans.xml</b> from classpath(this is usual Spring beans config that defines all
+resolving strategies and their order).
+</i>
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<i>Make sure that resolving strategies are in the right order: some
+projects may be matched by several resolving strategies. By default
+resolving strategies are in the following
+order:</i>
+    </p>
+ 
+
+    <h4>
+<a name="project_descriptor_resolving_strategy26"></a>Project Descriptor resolving strategy
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+This resolving strategy is the strictest resolving strategy. This
+strategy based on the descriptor file (see
+above).
+    </p>
+ 
+
+    <h4>
+<a name="eclipse_based_resolving_strategy27"></a>Eclipse based resolving strategy
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Previously default resolving strategy that checks that it contains
+&#147;openlbuilder<i>&#148; </i>section in &#147;.project&#148; file (eclipse project description file)
+and search all wrappers that will represent module.
+
+    </p>
+ 
+
+    <p class="MsoBodyText">
+By default wrappers will be searched in <i>gen</i> folder among the java classes with ending &#147;Wrapper.java&#148;. But
+you can change this defaults by setting system
+properties:
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<b>org.openl.rules.wrapper.dir</b> &#150; list of directories to search wrappers separated by &quot;,
+&quot;
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<b>org.openl.rules.wrapper.suffixes</b> - list of wrapper endings separated by &quot;, &quot;
+    </p>
+ 
+
+    <h4>
+<a name="excel_file_resolving_strategy28"></a>Excel file resolving strategy
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+This is the resolving strategy for the simplest OpenL project which
+contains only Excel files in root without wrappers and descriptor. Each
+Excel file represents
+module.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

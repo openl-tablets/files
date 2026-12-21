@@ -1,0 +1,51 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+OpenL Type System
+    </title>
+
+    <script>
+var file_name="__OpenLTypeSystem.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="openl_type_system86"></a>OpenL Type System
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Everybody knows that Java is a type-safe language. But it&#39;s
+type-safety ends when Java has to deal with types that lie outside of
+Java type system - like database tables, http requests or XML files.
+There are two approaches to deal with those &quot;external&quot; types -
+use API or use code-generation. API approach is inherently not
+type-safe, it treats attribute as literal strings, therefore even
+spelling errors will be visible only in runtime. Another problem with
+API - it is well, API-specific, so unless the standard API exists, your
+program becomes dependent on the particular API. The approach with
+code-generation is better, but it also introduce an extra building step
+and is dependent on particular generator, especially the part where
+names and name spaces are converted into Java names and packages. Often,
+the generators introduce dependencies with runtime libraries that also
+affect the portability of the code. Finally, generators usually require
+full conversion from external data into Java objects that may incur an
+unnecessary performance penalty in the case where you need to access
+only a few attributes. OpenL Open Type system gives you the simple way
+to add new types into OpenL language, all you need is to define a class
+object that implements IOpenClass interface and add it to OpenL type
+system. The implementations can vary, but access to object&#39;s
+attributes and methods will have the same syntax and will provide the
+same type-checking in all OpenL code throughout your application.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

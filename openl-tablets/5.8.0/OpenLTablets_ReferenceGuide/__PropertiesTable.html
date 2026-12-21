@@ -1,0 +1,245 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Properties Table
+    </title>
+
+    <script>
+var file_name="__PropertiesTable.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="properties_table72"></a><a name="_Properties_Table"></a>Properties Table
+    </h3>
+ 
+    <h5>
+<a name="description73"></a>Description
+    </h5> 
+
+    <p class="MsoBodyText">
+A <b>properties</b> table is used to define the module and category level properties
+inherited by tables. The properties table has the following
+structure:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Properties table elements
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="84">
+ 
+
+            <p>
+Element
+            </p>
+ 
+          </th> 
+          <th valign="top" width="588">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+Properties
+          </p>
+ 
+        </td> 
+        <td valign="top" width="588">
+ 
+
+          <p class="Tabletext">
+Reserved word that defines the type of the table. It can be followed by
+a Java identifier. In this case, the properties table value becomes
+accessible in rules as a field of such name and of the
+<b>TableProperties</b> type.<i></i>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+scope
+          </p>
+ 
+        </td> 
+        <td valign="top" width="588">
+ 
+
+          <p class="Tabletext">
+Identifies levels on which the property inheritance is defined.
+Available values are as
+follows:
+          </p>
+ 
+
+          <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="575">
+ 
+            <thead>
+ 
+              <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+                <th valign="top" width="93">
+ 
+
+                  <p>
+Scope level
+                  </p>
+ 
+                </th> 
+                <th valign="top" width="482">
+ 
+
+                  <p>
+Description
+                  </p>
+ 
+                </th> 
+              </tr> 
+            </thead> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="93">
+ 
+
+                <p class="Tabletext">
+Module
+                </p>
+ 
+              </td> 
+              <td valign="top" width="482">
+ 
+
+                <p class="Tabletext">
+Identifies properties defined for the whole module and inherited by all
+tables in it. There can be only one table with the
+<b>Module</b> scope in one module.
+                </p>
+ 
+
+                <div>
+<img border="0" hspace="1" src="images/SMPUserimage053.gif" />
+                </div>
+ 
+
+                <p class="caption">
+Figure <span class="msoIns">32</span><span class="msoDel"></span>: A properties table with the Module level scope
+                </p>
+ 
+              </td> 
+            </tr> 
+            <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+              <td valign="top" width="93">
+ 
+
+                <p class="Tabletext">
+Category
+                </p>
+ 
+              </td> 
+              <td valign="top" width="482">
+ 
+
+                <p class="Tabletext">
+Identifies properties applied to all tables where the category name
+equals the name specified in the
+<b>category</b> element.
+                </p>
+ 
+
+                <div>
+<img border="0" hspace="1" src="images/SMPUserimage054.gif" />
+                </div>
+ 
+
+                <p class="caption">
+Figure <span class="msoIns">33</span><span class="msoDel"></span>: A properties table with the Category level scope
+                </p>
+ 
+              </td> 
+            </tr> 
+          </table>
+ &nbsp; 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+category
+          </p>
+ 
+        </td> 
+        <td valign="top" width="588">
+ 
+
+          <p class="Tabletext">
+Defines the category if the <b>scope </b>element<b> </b>is set to <b>Category.</b>If no value is specified, the category name is retrieved from the sheet
+name.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="84">
+ 
+
+          <p class="Tabletext">
+Module
+          </p>
+ 
+        </td> 
+        <td valign="top" width="588">
+ 
+
+          <p class="Tabletext">
+Identifies that properties can be overridden and inherited on the Module
+level.
+
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+<toc label="Chapter 2: Creating Tables for OpenL Tablets">
+<topic label="Table Recognition Algorithm" href="__TableRecognitionAlgorithm.html"></topic>
+<topic label="Table Properties" href="__TableProperties.html"><topic label="Table Versioning" href="__TableVersioning.html"></topic>
+</topic>
+<topic label="Table Types" href="__TableTypes.html"><topic label="Decision Table" href="__DecisionTable.html"></topic>
+<topic label="Data Type Table" href="__DataTypeTable.html"></topic>
+<topic label="Data Table" href="__DataTable.html"></topic>
+<topic label="Test Table" href="__TestTable.html"></topic>
+<topic label="Run Method Table" href="__RunMethodTable.html"></topic>
+<topic label="Method Table" href="__MethodTable.html"></topic>
+<topic label="Configuration Table" href="__ConfigurationTable.html"></topic>
+<topic label="Properties Table" href="__PropertiesTable.html"></topic>
+<topic label="Spreadsheet Table" href="__SpreadsheetTable.html"></topic>
+<topic label="Column Match Table" href="__ColumnMatchTable.html"></topic>
+<topic label="TBasic Table" href="__TBasicTable.html"></topic>
+</topic>
+</toc>

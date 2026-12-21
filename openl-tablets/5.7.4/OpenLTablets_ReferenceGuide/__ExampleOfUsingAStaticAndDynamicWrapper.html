@@ -1,0 +1,282 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Example of Using a Static and Dynamic Wrapper
+    </title>
+
+    <script>
+var file_name="__ExampleOfUsingAStaticAndDynamicWrapper.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="example_of_using_a_static_and_dynamic_wrapper103"></a><a name="_Example_of_Using_Static and Dynamic"></a><a name="_Example_of_Using_a Static and Dynam"></a>Example of Using a Static and Dynamic Wrapper
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+The following example illustrates the use of static and dynamic
+wrappers:
+    </p>
+ 
+
+    <p class="codelines">
+<code>public class Tutorial1Main {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>public interface Tutorial1Rules {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>void hello1(int i);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>public static void main(String[] args) </code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>{</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>out.println(&quot;\n* OpenL Tutorial 1\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>out.println(&quot;Working using static wrapper...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>callRulesWithStaticWrapper();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>out.println(&quot;\nWorking using dynamic wrapper...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>callRulesWithDynamicWrapper();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>private static void callRulesWithStaticWrapper() {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Get current hour</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Calendar calendar = Calendar.getInstance();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>int hour = calendar.get(Calendar.HOUR_OF_DAY);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Creates new instance of Java Wrapper for our lesson</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Tutorial_1Wrapper tut1 = new Tutorial_1Wrapper();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Step 1</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>out.println(&quot;* Executing OpenL rules...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// Call the method wrapping Decision Table &quot;hello1&quot;</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>tut1.hello1(hour);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>private static void callRulesWithDynamicWrapper(){</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// Creates new instance of OpenL Rules Factory</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>RuleEngineFactory&lt;Tutorial1Rules&gt; rulesFactory = new
+RuleEngineFactory&lt;Tutorial1Rules&gt;(&quot;rules/Tutorial_1.xls&quot;,
+Tutorial1Rules.class);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Creates new instance of dynamic Java Wrapper for our lesson</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Tutorial1Rules rules = rulesFactory.newInstance();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Get current hour</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Calendar calendar = Calendar.getInstance();</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>int hour = calendar.get(Calendar.HOUR_OF_DAY);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>out.println(&quot;* Executing OpenL rules...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>rules.hello1(hour);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

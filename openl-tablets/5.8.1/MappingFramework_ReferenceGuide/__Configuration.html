@@ -1,0 +1,642 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Configuration
+    </title>
+
+    <script>
+var file_name="__Configuration.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="configuration35"></a>Configuration
+    </h2>
+ 
+
+    <p class="MsoNormal">
+Configurations are used to set default mapping parameters.
+    </p>
+ 
+
+    <p class="MsoNormal">
+By default, the mapper uses the following policies during mapping
+process:
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Name</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Value</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Description</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p class="MsoNormal">
+MapNulls
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p class="MsoNormal">
+true
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p align="left" class="MsoNormal">
+Defines how null values will be processed: skipped or mapped as usual.
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p align="left" class="MsoNormal">
+MapEmptyStrings
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p class="MsoNormal">
+true
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p align="left" class="MsoNormal">
+Defines how empty strings will be processed: skipped or mapped as usual.
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p class="MsoNormal">
+TrimStrings
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p class="MsoNormal">
+false
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p class="MsoNormal">
+Defines how strings will be processed: trim operation will be executed
+or
+not.
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p class="MsoNormal">
+Fields are required
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p class="MsoNormal">
+false
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p class="MsoNormal">
+Defines that fields are required and they cannot be null.
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="134">
+ 
+
+            <p class="MsoNormal">
+Apply wildcard
+            </p>
+ 
+          </td> 
+          <td valign="top" width="103">
+ 
+
+            <p class="MsoNormal">
+true
+            </p>
+ 
+          </td> 
+          <td valign="top" width="226">
+ 
+
+            <p class="MsoNormal">
+Defines that mapping processor will map matching fields implicitly.
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">28</span><span class="SubtleEmphasis">. Mapping default policies</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+In accordance with business needs policies could be changed with
+configuration components. Configuration can be applied at global level
+and at class level. Configurations are
+optional.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="6" nowrap valign="top" width="532">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data GlobalConfiguration globalConfiguration</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="71">
+ 
+
+            <p class="MsoNormal">
+<b>mapNulls</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="83">
+ 
+
+            <p class="MsoNormal">
+<b>trimStrings</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="117">
+ 
+
+            <p class="MsoNormal">
+<b>mapEmptyStrings</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="116">
+ 
+
+            <p class="MsoNormal">
+<b>requiredFields</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="80">
+ 
+
+            <p class="MsoNormal">
+<b>dateFormat</b><b></b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="65">
+ 
+
+            <p class="MsoNormal">
+<b>wildcard</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="71">
+ 
+
+            <p class="MsoNormal">
+<b>Map Nulls</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="83">
+ 
+
+            <p class="MsoNormal">
+<b>Trim Strings</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="117">
+ 
+
+            <p class="MsoNormal">
+<b>Map Empty Strings</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="116">
+ 
+
+            <p class="MsoNormal">
+<b>Fields are required</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="80">
+ 
+
+            <p class="MsoNormal">
+<b>Date format</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="65">
+ 
+
+            <p class="MsoNormal">
+<b>Wildcard</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="71">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="83">
+ 
+
+            <p class="MsoNormal">
+TRUE
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="117">
+ 
+
+            <p class="MsoNormal">
+TRUE
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="116">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+          <td valign="top" width="80">
+ 
+
+            <p class="MsoNormal">
+MM-dd-yyyy
+            </p>
+ 
+          </td> 
+          <td valign="top" width="65">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">29</span><span class="SubtleEmphasis">. Mapping process configuration definition at global level</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Global configuration must be only one. If there is several definitions,
+an exception will be
+thrown.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="8" nowrap valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data ClassMappingConfiguration classConfiguration</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>mapNulls</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>trimStrings</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>mapEmptyStrings</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>requiredFields</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>dateFormat</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>wildcard</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Class A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Class B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Map Nulls</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Trim Strings</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Map Empty Strings</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Fields are required</b><b></b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Date format</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Wildcard</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+A
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+B
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+TRUE
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+MM-dd-yyyy
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+FALSE
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">30</span><span class="SubtleEmphasis">. Mapping process configuration definition at class level</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+A class level configuration will be used by mapper for specified class
+pair mapping independent of mapping
+direction.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

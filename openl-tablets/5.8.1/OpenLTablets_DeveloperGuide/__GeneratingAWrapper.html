@@ -1,0 +1,792 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Generating a Wrapper
+    </title>
+
+    <script>
+var file_name="__GeneratingAWrapper.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="generating_a_wrapper32"></a>Generating a Wrapper
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+Access to rules and data in Excel tables is realized through <span class="SpellE">OpenL</span> Tablets API. <span class="SpellE">OpenL</span> Tablets provides wrappers to developers to facilitate easier usage. 
+    </p>
+ 
+
+    <h4>
+<a name="generating_a_dynamic_wrapper33"></a><a name="_Generating_a_Dynamic_Wrapper"></a>Generating a Dynamic Wrapper
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Only an interface must be defined when creating a project for a dynamic
+wrapper.
+<span class="SpellE">OpenL</span> Tablets users can clearly define rules displayed in the application by using
+this interface. Using dynamic wrappers is a recommended
+practice.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+This section illustrates the creation of a dynamic wrapper for a <b>Simple </b>project in Eclipse with the <span class="SpellE">OpenL</span> Tablets Eclipse Update Site installed. Only one rule <b>hello1 </b>is created in the <b>Simple </b>project by default.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/SMPUserimage010.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 4: The hello1 rule table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="2">
+
+        <p>
+In the project <span class="SpellE"><code>src</code></span> folder, create an interface as follows:
+        </p>
+
+      </li>
+
+      <p class="listcode">
+<code></code>
+      </p>
+
+      <p class="listcode">
+<span class="GramE"><code>public</code></span><code> interface Simple {</code>
+      </p>
+
+      <p class="listcode">
+<code><span class="GramE">void</span> hello1(<span class="SpellE">int</span> <span class="SpellE">i</span>);</code>
+      </p>
+
+      <p class="listcode">
+<code>}</code>
+      </p>
+
+      <p class="listcode">
+<code></code>
+      </p>
+
+      <li value="3">
+
+        <p>
+Create a class for a wrapper as follows:
+        </p>
+
+      </li>
+
+      <p class="listcode">
+<span class="GramE">package</span> template;
+      </p>
+
+      <p class="listcode">
+<span class="GramE">import</span> static <span class="SpellE">java.lang.System.out</span>;
+      </p>
+
+      <p class="listcode">
+<span class="GramE">import</span> <span class="SpellE">org.openl.rules.runtime.RuleEngineFactory</span>;
+      </p>
+
+      <p class="listcode">
+<span class="GramE">public</span> class <span class="SpellE">Dynamic_wrapper</span> {
+      </p>
+
+      <p class="listcode">
+<span class="GramE">public</span> static void main(String[] <span class="SpellE">args</span>) {
+      </p>
+
+      <p class="listcode">
+//define the interface
+      </p>
+
+      <p class="listcode">
+<span class="SpellE">RuleEngineFactory</span>&lt;simple&gt; <span class="SpellE">rulesFactory</span> = 
+      </p>
+
+      <p class="listcode">
+<span class="GramE">new</span> <span class="SpellE">RuleEngineFactory</span>&lt;Simple&gt;(&quot;rules/TemplateRules.xls&quot;, 
+      </p>
+
+      <p class="listcode">
+<span class="SpellE">Simple.class</span>);
+      </p>
+
+      <p class="listcode">
+Simple rules = <span class="SpellE"><span class="GramE">rulesFactory.newInstance</span></span><span class="GramE">(</span>);
+      </p>
+
+      <p class="listcode">
+<span class="GramE">rules.hello1(</span>12);
+      </p>
+
+      <p class="listcode">
+}
+      </p>
+
+      <p class="listcode">
+}
+      </p>
+
+      <p class="listcontinue">
+When the class is run, it executes and displays <b>Good Afternoon, World!</b>
+      </p>
+
+    </ol>
+                            
+
+    <h4>
+<a name="generating_a_static_wrapper34"></a><a name="_Run-time_Context"></a><a name="_Generating_a_Static_Wrapper"></a>Generating a Static Wrapper
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+To generate a static wrapper class, proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="4">
+
+        <p>
+Configure the Ant task file as described in <a href="__GeneratingAWrapper.html#_Configuring_the_Ant">Configuring the Ant Task File</a>.
+        </p>
+
+      </li>
+      <li value="5">
+
+        <p>
+Execute the Ant task file as described in <a href="__GeneratingAWrapper.html#_Executing_the_Ant">Executing the Ant Task File</a>.
+        </p>
+
+      </li>
+    </ol>
+  
+
+    <p class="MsoBodyText">
+For an example of how to use a static and dynamic wrapper, see <a href="__GeneratingAWrapper.html#_Example_of_Using_Static and Dynamic">Example of Using Static and Dynamic Wrappers</a>.
+    </p>
+ 
+    <h5>
+<a name="configuring_the_ant_task_file35"></a><a name="_Configuring_the_Ant"></a><a name="_Configuring_the_Ant_Task File"></a>Configuring the Ant Task File
+    </h5> 
+
+    <p class="MsoBodyText">
+Create Ant build file which will be contains task to generate wrapper.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+The following is an example of the build file (<span class="SpellE"><code>GenerateJavaWrapper.build.xml</code></span> file):
+    </p>
+ 
+
+    <p class="codelines">
+&lt;project name=&quot;<span class="SpellE">GenJavaWrapper</span>&quot; default=&quot;generate&quot; <span class="SpellE">basedir</span>=&quot;<span class="GramE">..</span>/&quot;&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;<span class="SpellE">taskdef</span> name=&quot;<span class="SpellE">openlgen</span>&quot; <span class="SpellE">classname</span>=&quot;<span class="SpellE">org.openl.conf.ant.JavaWrapperAntTask</span>&quot;/&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;target name=&quot;generate&quot;&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;echo message=&quot;Generating wrapper classes...&quot;/&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;<span class="SpellE">openlgen</span> <span class="SpellE">openlName</span>=&quot;org.openl.xls&quot; <span class="SpellE">userHome</span>=&quot;.&quot; 
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">srcFile</span></span>=&quot;rules/Rules.xls&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">targetClass</span></span>=&quot;<span class="SpellE">com.exigen.claims.RulesWrapper</span>&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">displayName</span></span>=&quot;Rule table wrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">targetSrcDir</span></span>=&quot;<span class="SpellE">gen</span>&quot;
+    </p>
+ 
+
+    <p class="codelines">
+&gt;&nbsp;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/<span class="SpellE">openlgen</span>&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;<span class="SpellE">openlgen</span> <span class="SpellE">openlName</span>=&quot;org.openl.xls&quot; <span class="SpellE">userHome</span>=&quot;.&quot; 
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">srcFile</span></span>=&quot;rules/Data.xls&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE">targetClass</span>=&quot; <span class="SpellE">com.exigen.claims.DataWrapper</span>&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">displayName</span></span>=&quot;Data table wrapper&quot;
+    </p>
+ 
+
+    <p class="codelines">
+<span class="SpellE"><span class="GramE">targetSrcDir</span></span>=&quot;<span class="SpellE">gen</span>&quot;
+    </p>
+ 
+
+    <p class="codelines">
+&gt;&nbsp;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/<span class="SpellE">openlgen</span>&gt;
+    </p>
+  
+
+    <p class="codelines">
+&lt;/target&gt;
+    </p>
+ 
+
+    <p class="codelines">
+&lt;/project&gt;
+    </p>
+  
+
+    <p class="MsoBodyText">
+For each Excel file, an individual <code>&lt;<span class="SpellE">openlgen</span>&gt;</code> section must be added between the <code>&lt;target&gt;</code> and <code>&lt;/target&gt;</code> tags.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Each <code>&lt;<span class="SpellE">openlgen</span>&gt;</code> section has a number of parameters that must be adjusted. The following
+table describes
+<code>&lt;<span class="SpellE">openlgen</span>&gt;</code> section parameters:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="672">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Parameters in the &lt;<span class="SpellE">openlgen</span>&gt; section
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="152">
+ 
+
+            <p>
+Parameter
+            </p>
+ 
+          </th> 
+          <th valign="top" width="520">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>openlName</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE">OpenL</span> configuration to be used. For <span class="SpellE">OpenL</span> Tablets, the following value must always be used:
+          </p>
+ 
+
+          <p class="Tabletext">
+<code>org.openl.xls</code>
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>userHome</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Location of user defined resources relative to the current <span class="SpellE">OpenL</span> Tablets project.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>srcFile</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Reference to the Excel or Word file for which a wrapper class must be
+generated.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>targetClass</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Full name of the wrapper class to be generated.
+          </p>
+ 
+
+          <p class="Tabletext">
+<span class="SpellE">OpenL</span> Web Studio recognizes modules in projects by wrapper classes and uses their names
+in the user interface. If there are multiple wrappers with identical
+names, only one of them is recognized as a module in
+<span class="SpellE">OpenL</span> Web Studio.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>displayName</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+End user oriented title of the file that appears in <span class="SpellE">OpenL</span> Web Studio.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="152">
+ 
+
+          <p class="Tabletext">
+<span class="SpellE"><code>targetSrcDir</code></span><code></code>
+          </p>
+ 
+        </td> 
+        <td valign="top" width="520">
+ 
+
+          <p class="Tabletext">
+Folder where the generated wrapper class must be placed.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+    <h5>
+<a name="executing_the_ant_task_file36"></a><a name="_Executing_the_Ant"></a><a name="_Executing_the_Ant_Task File"></a>Executing the Ant Task File
+    </h5> 
+
+    <p class="MsoBodyText">
+To execute the Ant task file and generate wrappers, proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="6">
+
+        <p>
+In Eclipse, refresh the project.
+        </p>
+
+      </li>
+      <li value="7">
+
+        <p>
+Execute the Ant task XML file as an Ant build.
+        </p>
+
+      </li>
+      <li value="8">
+
+        <p>
+Refresh the project again so that wrapper classes are displayed in
+Eclipse.
+        </p>
+
+      </li>
+    </ol>
+   
+
+    <p class="MsoBodyText">
+Once wrappers are generated, the corresponding Excel or Word files can
+be used in the
+solution.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Draw your attention that wrapper classes are generated before your
+project will be compiled. It means that if you use data types what are
+defined in
+<span class="SpellE">OpenL</span> rules file they will be generated into your project and then all
+classes (including generated ones) will be compiled. If you are going to
+use data types what are defined out of
+<span class="SpellE">OpenL</span> rules file they have to be compiled before you run the Ant task.
+    </p>
+ 
+
+    <h4>
+<a name="example_of_using_a_static_and_dynamic_wrapper37"></a><a name="_Example_of_Using_Static and Dynamic"></a><a name="_Example_of_Using_a Static and Dynam"></a>Example of Using a Static and Dynamic Wrapper
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+The following example illustrates the use of static and dynamic
+wrappers:
+    </p>
+ 
+
+    <p class="codelines">
+<span class="GramE"><code>public</code></span><code> class Tutorial1Main {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">public</span> interface Tutorial1Rules {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<span class="GramE"><code>void</code></span><code> hello1(<span class="SpellE">int</span> <span class="SpellE">i</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">public</span> static void main(String[] <span class="SpellE">args</span>) </code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>{</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">out.println</span></span><span class="GramE">(</span>&quot;\n* <span class="SpellE">OpenL</span> Tutorial 1\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">out.println</span></span><span class="GramE">(</span>&quot;Working using static wrapper...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">callRulesWithStaticWrapper</span></span><span class="GramE">(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">out.println</span></span><span class="GramE">(</span>&quot;\<span class="SpellE">nWorking</span> using dynamic wrapper...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">allRulesWithDynamicWrapper</span></span><span class="GramE">(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">private</span> static void <span class="SpellE">callRulesWithStaticWrapper</span>() {</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Get current hour</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Calendar <span class="SpellE">calendar</span> = <span class="SpellE"><span class="GramE">Calendar.getInstance</span></span><span class="GramE">(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">int</span></span> hour = <span class="SpellE">calendar.get</span>(<span class="SpellE">Calendar.HOUR_OF_DAY</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Creates new instance of Java Wrapper for our lesson</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Tutorial_1Wrapper tut1 = new Tutorial_<span class="GramE">1Wrapper(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Step 1</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">out.println</span></span><span class="GramE">(</span>&quot;* Executing <span class="SpellE">OpenL</span> rules...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// Call the method wrapping Decision Table &quot;hello1&quot;</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">tut1.hello1(</span>hour);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">private</span> static void <span class="SpellE">callRulesWithDynamicWrapper</span>(){</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>// <span class="GramE">Creates</span> new instance of <span class="SpellE">OpenL</span> Rules Factory</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE">RuleEngineFactory</span>&lt;Tutorial1Rules&gt; <span class="SpellE">rulesFactory</span> = </code>
+    </p>
+ 
+
+    <p class="codelines">
+<span class="GramE"><code>new</code></span><code> <span class="SpellE">RuleEngineFactory</span>&lt;Tutorial1Rules&gt;(&quot;rules/Tutorial_1.xls&quot;,
+Tutorial1Rules.class);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Creates new instance of dynamic Java Wrapper for our lesson</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Tutorial1Rules rules = <span class="SpellE"><span class="GramE">rulesFactory.newInstance</span></span><span class="GramE">(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>//Get current hour</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>Calendar <span class="SpellE">calendar</span> = <span class="SpellE"><span class="GramE">Calendar.getInstance</span></span><span class="GramE">(</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">int</span></span> hour = <span class="SpellE">calendar.get</span>(<span class="SpellE">Calendar.HOUR_OF_DAY</span>);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code></code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="SpellE"><span class="GramE">out.println</span></span><span class="GramE">(</span>&quot;* Executing <span class="SpellE">OpenL</span> rules...\n&quot;);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code><span class="GramE">rules.hello1(</span>hour);</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+ 
+
+    <p class="codelines">
+<code>}</code>
+    </p>
+  <br clear="all" />
+  </body>
+</html>

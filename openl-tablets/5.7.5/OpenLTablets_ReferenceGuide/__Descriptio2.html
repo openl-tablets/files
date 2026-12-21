@@ -1,0 +1,64 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Description
+    </title>
+
+    <script>
+var file_name="__Descriptio2.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="description118"></a>Description
+    </h3>
+ 
+
+    <p>
+Dependency feature allows including one module to another by its name.
+It`s done for more flexibility and convenience. For example user has
+several projects with different modules, all his projects share the same
+domain model or use similar helpers methods, so to avoid rules
+duplication, user can put his common rules and data to separate module
+and add this module as dependency for all modules where it`s
+needed.
+    </p>
+  
+
+    <div class="MsoBodyText">
+<img border="0" hspace="1" src="images/__image069.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 42: Example of including one module to another as dependency
+    </p>
+ 
+
+    <p>
+To add dependency to module, simply add the instruction to Environment
+table, use command
+<i>dependency</i> and the name of the module you want to add. Module can contain any
+number of dependencies. Dependency modules may also have dependencies.
+Avoid cyclic
+dependencies.
+    </p>
+ 
+
+    <p>
+When OpenL is processing module, if there is any dependency declaration,
+it tries to load and compile it first before root module. When all
+required dependencies have been successfully compiled, OpenL compiles
+root module itself with awareness about rules and data from
+dependencies.
+    </p>
+  <br clear="all" />
+  </body>
+</html>

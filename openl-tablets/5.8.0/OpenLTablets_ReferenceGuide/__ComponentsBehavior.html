@@ -1,0 +1,235 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Components behavior
+    </title>
+
+    <script>
+var file_name="__ComponentsBehavior.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="components_behavior122"></a>Components behavior
+    </h3>
+ 
+
+    <p class="MsoNormal">
+All OpenL components can be divided into 3 types:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+Rules or Methods (<a href="__DecisionTable.html#_Decision_Table">Decision table</a>, <a href="__SpreadsheetTable.html#_Spreadsheet_Table">Spreadsheet</a>, <a href="__RunMethodTable.html#_Run_Data_Table">Method</a>, <a href="__TBasicTable.html#_Tbasic_TBasic_Table">TBasic</a>, etc)
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+Data or Data fields (<a href="__DataTable.html#_Data_Table">Data table</a>)
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+Datatypes or Java beans (<a href="__DataTypeTable.html#_////Data_Type_Table">Datatype table</a>)
+        </p>
+
+      </li>
+    </ul>
+   
+
+    <p class="MsoBodyText">
+The table below describes the behavior of different OpenL components in
+dependency
+infrastructure.
+    </p>
+  
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" width="735">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="33%">
+ 
+
+            <p>
+Components
+            </p>
+ 
+
+            <p>
+Operations
+            </p>
+ 
+          </td> 
+          <td valign="top" width="39%">
+ &nbsp; 
+
+            <p align="center">
+Methods
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ &nbsp; 
+
+            <p align="center">
+Datatypes
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ &nbsp; 
+
+            <p align="center">
+Data fields
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="33%">
+ 
+
+            <p>
+Can access components in root module from dependency
+            </p>
+ 
+          </td> 
+          <td valign="top" width="39%">
+ 
+
+            <p align="center">
+yes
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p align="center">
+yes
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p>
+yes
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="33%">
+ 
+
+            <p>
+Both root and dependency modules contain similar component
+            </p>
+ 
+          </td> 
+          <td valign="top" width="39%">
+ 
+
+            <p>
+1)Methods with the same signature and without dimension properties:
+methods will be wrapped by Method Dispatcher, no errors at compile time.
+Ambiguous method exception will be thrown at runtime.
+
+            </p>
+ 
+
+            <p>
+2)Methods with the same signature and with a number of dimension
+properties: they will be wrapped by Method Dispatcher. At runtime will
+be executed method that matches the runtime context
+properties.
+            </p>
+ 
+
+            <p>
+3)Methods with the same signature and with property active: only one table
+can be set to true (appropriate validation will check this case at
+compile
+time).
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p align="center">
+Duplicate exception
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p align="center">
+The field from the root module will be used
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="33%">
+ 
+
+            <p>
+None of root and dependency modules contain the component
+            </p>
+ 
+          </td> 
+          <td valign="top" width="39%">
+ 
+
+            <p>
+There is no such method exception while compilation
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p align="center">
+There is no such datatype exception while compilation
+            </p>
+ 
+          </td> 
+          <td valign="top" width="13%">
+ 
+
+            <p align="center">
+There is no such field exception while compilation
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+   <br clear="all" />
+  </body>
+</html>

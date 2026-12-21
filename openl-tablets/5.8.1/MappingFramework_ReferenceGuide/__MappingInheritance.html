@@ -1,0 +1,274 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Mapping inheritance
+    </title>
+
+    <script>
+var file_name="__MappingInheritance.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="mapping_inheritance39"></a><a name="_Configuration"></a>Mapping inheritance
+    </h2>
+ 
+
+    <p align="left" class="MsoNormal">
+In case of mapping subclasses that also have base class attributes you
+don&#146;t need to define for this attributes individual mappings if
+they are already defined for super class mapping. For example, we have
+the following
+classes:
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>public class</b> Source {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>private</b> String firstField;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>private</b> String secondField;
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+}
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+<b>public class</b> ParentDest {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>private</b> String firstField;
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+}
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+<b>public class</b> ChildDest <b>extends</b> ParentDest {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>private</b> String secondField;
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+}
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+Next, we defined the following mapping:
+    </p>
+  
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="4" nowrap valign="top" width="314">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping</b><b></b><b>mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="92">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="92">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+ParentDest
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="92">
+ 
+
+            <p align="left" class="MsoNormal">
+firstField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+firstField
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+ChildDest
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="92">
+ 
+
+            <p align="left" class="MsoNormal">
+secondField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="95">
+ 
+
+            <p class="MsoNormal">
+secondField
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">33</span><span class="SubtleEmphasis">. Mapping attributes of parent class</span>
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+In case of mapping <span class="Style1Char">Source</span> object into <span class="Style1Char">ChildDest</span> mapping processor will use mappings of <span class="Style1Char">Source-ParentDest</span> class pair to map attributes of super class (<span class="Style1Char">Source.firstField</span> into <span class="Style1Char">ParentDest.firstField</span> in our example).
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,135 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Generating a Dynamic Wrapper
+    </title>
+
+    <script>
+var file_name="__GeneratingADynamicWrapper.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="generating_a_dynamic_wrapper102"></a><a name="_Generating_a_Dynamic_Wrapper"></a>Generating a Dynamic Wrapper
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+Only an interface must be defined when creating a project for a dynamic
+wrapper.
+OpenL Tablets users can clearly define rules displayed in the application by using
+this interface. Using dynamic wrappers is a recommended
+practice.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+This section illustrates the creation of a dynamic wrapper for a <b>Simple </b>project in Eclipse with the OpenL Tablets Eclipse Update Site installed. Only one rule <b>hello1 </b>is created in the <b>Simple </b>project by default.
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/__image059.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 37: The hello1 rule table
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Proceed as follows:
+    </p>
+ 
+
+    <ol type="1">
+      <li value="1">
+
+        <p>
+In the project <code>src</code> folder, create an interface as follows:
+        </p>
+
+      </li>
+
+      <p class="listcode">
+public interface simple {
+      </p>
+
+      <p class="listcode">
+void hello1(int i);
+      </p>
+
+      <p class="listcode">
+}
+      </p>
+
+      <li value="2">
+
+        <p>
+Create a class for a wrapper as follows:
+        </p>
+
+      </li>
+
+      <p class="listcode">
+package template;
+      </p>
+
+      <p class="listcode">
+import static java.lang.System.out;
+      </p>
+
+      <p class="listcode">
+import org.openl.rules.runtime.RuleEngineFactory;
+      </p>
+
+      <p class="listcode">
+public class Dynamic_wrapper {
+      </p>
+
+      <p class="listcode">
+public static void main(String[] args) {
+      </p>
+
+      <p class="listcode">
+//define the interface
+      </p>
+
+      <p class="listcode">
+RuleEngineFactory&lt;simple&gt; rulesFactory = new
+RuleEngineFactory&lt;simple&gt;(&quot;rules/TemplateRules.xls&quot;,
+simple.class);
+      </p>
+
+      <p class="listcode">
+simple rules = rulesFactory.newInstance();
+      </p>
+
+      <p class="listcode">
+rules.hello1(12);
+      </p>
+
+      <p class="listcode">
+}
+      </p>
+
+      <p class="listcode">
+}
+      </p>
+
+      <p class="listcontinue">
+When the class is run, it executes and displays <b>Good Afternoon, World!</b>
+      </p>
+
+    </ol>
+                       <br clear="all" />
+  </body>
+</html>

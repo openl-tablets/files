@@ -1,0 +1,205 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Custom bean factories
+    </title>
+
+    <script>
+var file_name="__CustomBeanFactories.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="custom_bean_factories37"></a>Custom bean factories
+    </h2>
+ 
+
+    <p class="MsoNormal">
+You can configure mapper to use custom bean factories to create new
+instances of destination data objects during the mapping process. By
+default mapper just creates a new instance of any destination objects
+using a default constructor. You can specify your own bean factories to
+instantiate the data objects.
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+Your custom bean factory must implement the <span class="Style1Char">org.dozer.BeanFactory</span> interface. 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>public interface</b> BeanFactory {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Object createBean(Object source, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; sourceClass, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+String targetBeanId);
+    </p>
+  
+
+    <p class="MsoNormal">
+}
+    </p>
+ 
+
+    <p class="MsoNormal">
+Finally you should update configuration for target class.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="4" nowrap valign="top">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data ClassMappingConfiguration classConfiguration</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>classABeanFactory</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>class</b><b>B</b><b>BeanFactory</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Class A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>Class B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b><b></b><b>Bean</b><b></b><b>Factory</b>
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b> B </b><b>Bean</b><b></b><b>Factory</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+A
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top">
+ 
+
+            <p class="MsoNormal">
+B
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+ClassABeanFactory
+            </p>
+ 
+          </td> 
+          <td valign="top">
+ 
+
+            <p class="MsoNormal">
+ClassBBeanFactory
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">31</span><span class="SubtleEmphasis">.Bean factory using example</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Dozer framework provides <span class="Style1Char">org.dozer.factory.JAXBBeanFactory</span> and <span class="Style1Char">org.dozer.factory.</span><i>XMLBeanFactory</i> classes to support JAXB and XMLBeans objects.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,91 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+OpenL Programming Language Framework
+    </title>
+
+    <script>
+var file_name="__OpenLProgrammingLanguageFramework.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="openl_programming_language_framework87"></a>OpenL Programming Language Framework
+    </h2>
+ 
+
+    <p class="MsoNormal">
+As we all know, Business Rules consist of rules. Each Rule has Condition
+and Action. Condition is a boolean expression (the one that returns true
+or false). Action can be any sequence(usually simple) of programming
+statements. What kind of language is most suitable for this task?
+
+    </p>
+ 
+
+    <p>
+Let&#39;s take a look at the expression, that probably is as ubiquitous
+in any BR doc as &quot;if customer&#39;s level is GOLD&quot;
+:
+    </p>
+  
+    <pre>
+<code><b>driver.age &lt; 25</b></code>
+    </pre>
+    <pre>
+<code><b></b></code>
+    </pre> 
+
+    <p>
+From the semantic perspective, the expression intents to define the
+relationship between some value defined by &#39;driver.age&#39;
+expression and literal &#39;25&#39;. One might guess, that the English
+semantic of the statement could be any of if age of the driver is less
+than 25 years or select drivers who are younger than 25 years old or
+some other.
+
+    </p>
+ 
+
+    <p>
+From the programming language perspective, the semantic part is
+irrelevant, the statement should only be:
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+a valid statement in the language grammar 
+    </p>
+ 
+
+    <p class="MsoNormal">
+a statement should be correct from the type-checking point of view 
+    </p>
+ 
+
+    <p class="MsoNormal">
+if language is compiled, the valid binary code or some other results of
+compiling (for example bytecode, or even code in some other target
+language might also be considered as possible results of the compiling)
+should be produced from the statement
+
+    </p>
+ 
+
+    <p class="MsoNormal">
+some kind of runtime system, interpreter or Virtual Machine should be
+able to execute (interpret) this statement&#39;s compiled code and
+produce a resulting object
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

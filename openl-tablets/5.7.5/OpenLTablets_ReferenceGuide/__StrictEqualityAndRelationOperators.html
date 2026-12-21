@@ -1,0 +1,48 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Strict equality and relation operators
+    </title>
+
+    <script>
+var file_name="__StrictEqualityAndRelationOperators.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="strict_equality_and_relation_operators95"></a>Strict equality and relation operators
+    </h3>
+ 
+
+    <p>
+Strict operators are same as their original prototypes but they used the
+strict comparison for float point values. Float point numbers are used
+in JVM as value with an inaccuracy. The original relation and equality
+operators are used inaccuracy of float point
+operations.For example: 
+    </p>
+ 
+
+    <p>
+<code>1.0 == 1.0000000000000002 &#150; returns <b>true</b> value,</code>
+    </p>
+ 
+
+    <p>
+<code>1.0 ==== 1.0000000000000002 (1.0 + ulp(1.0)) &#150; returns <b>false</b> value,</code>
+    </p>
+ 
+
+    <p>
+where<code></code>1.0000000000000002<code> = 1.0 + ulp(1.0).</code>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,180 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Wrappers
+    </title>
+
+    <script>
+var file_name="__Wrappers.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="wrappers11"></a><a name="_Wrappers"></a>Wrappers
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+<a name="OLE_LINK4"></a><a name="OLE_LINK3"></a>A <b>wrapper</b> is a Java class that exposes decision tables as Java methods, data
+tables as Java objects and allows developers to access table information
+from code. To access a particular table from Java code, a wrapper Java
+class must be generated for the Excel or Word file where the table is
+defined. Wrappers are essential for solutions where compiled
+<span class="SpellE">OpenL</span> Tablets project code is embedded in solution applications. If tables are
+accessed through web services, client applications are not aware of
+wrappers but they are still used on the
+server.
+    </p>
+  
+
+    <p class="MsoBodyText">
+Wrappers can be dynamic or static as described in the following table:
+    </p>
+ 
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+      <thead>
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th colspan="2" valign="top" width="672">
+ 
+
+            <p>
+Wrapper types
+            </p>
+ 
+          </th> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <th valign="top" width="144">
+ 
+
+            <p>
+Type
+            </p>
+ 
+          </th> 
+          <th valign="top" width="528">
+ 
+
+            <p>
+Description
+            </p>
+ 
+          </th> 
+        </tr> 
+      </thead> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="144">
+ 
+
+          <p class="Tabletext">
+Dynamic
+          </p>
+ 
+        </td> 
+        <td valign="top" width="528">
+ 
+
+          <p class="Tabletext">
+For a dynamic wrapper, only a rule interface must be defined upon
+project creation. The
+rules run-time factory provides instances implementing this interface in
+run-time.
+          </p>
+ 
+
+          <p class="Tabletext">
+Using dynamic wrappers, and not the static wrappers, is recommended.
+          </p>
+ 
+        </td> 
+      </tr> 
+      <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+        <td valign="top" width="144">
+ 
+
+          <p class="Tabletext">
+Static
+          </p>
+ 
+        </td> 
+        <td valign="top" width="528">
+ 
+
+          <p class="Tabletext">
+The wrapper Java class is generated in a rule project for a static wrapper,
+which contains all
+<span class="SpellE">OpenL</span> Tablets API usage logic to call rules.
+          </p>
+ 
+        </td> 
+      </tr> 
+    </table>
+ 
+
+    <p class="MsoBodyText">
+Using dynamic wrappers, rather than static wrappers<span class="GramE">,is</span> more advantageous as it enables <span class="SpellE">OpenL</span> Tablets users to clearly define the rules displayed in the application. Using a
+static wrapper can be inconvenient in that a wrapper must be regenerated
+each time a new version of
+<span class="SpellE">OpenL</span> Tablets is released.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+<span class="SpellE">OpenL</span> Tablets provides a specific Ant task that can be used for static generation of
+a wrapper from any Excel or Word file
+automatically.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+A static wrapper class must be regenerated in the following situations:
+    </p>
+ 
+
+    <ul>
+      <li>
+
+        <p>
+A table signature, such as method name, input parameters, and return
+values, is
+modified.
+        </p>
+
+      </li>
+      <li>
+
+        <p>
+A table is added or deleted in the corresponding file.
+        </p>
+
+      </li>
+    </ul>
+  
+
+    <p class="MsoBodyText">
+Wrapper classes do not have to be regenerated if table data is modified
+or if conditions and actions are added or
+removed.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+For more information on generating wrappers, see <a href="won&#39;t be used?.html#_Generating_a_Wrapper_">Generating a Wrapper</a>.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

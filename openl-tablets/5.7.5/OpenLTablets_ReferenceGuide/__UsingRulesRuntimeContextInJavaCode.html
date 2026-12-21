@@ -1,0 +1,136 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Using Rules Runtime Context in java code
+    </title>
+
+    <script>
+var file_name="__UsingRulesRuntimeContextInJavaCode.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="using_rules_runtime_context_in_java_code110"></a>Using Rules Runtime Context in java code
+    </h3>
+ 
+
+    <h4>
+<a name="openl_static_java_wrapper111"></a>OpenL static java wrapper
+    </h4>
+ 
+
+    <p>
+The following code spippet demonstrates how can be used rules runtime
+context and his variables in
+application.
+    </p>
+ 
+    <pre>
+<code>...</code>
+    </pre>
+    <pre>
+<code>TestWrapper wrapper = new TestWrapper();</code>
+    </pre>
+    <pre>
+<code>IRulesRuntimeContext context = wrapper.getRuntimeContext();</code>
+    </pre>
+    <pre>
+<code></code>
+    </pre>
+    <pre>
+<code>Calendar calendar = Calendar.getInstance();</code>
+    </pre>
+    <pre>
+<code>calendar.set(2003, 5, 15);</code>
+    </pre>
+    <pre>
+<code>context.setCurrentDate(calendar.getTime());</code>
+    </pre>
+    <pre>
+<code></code>
+    </pre>
+    <pre>
+<code>DoubleValue res1 = wrapper.driverRiskScoreOverloadTest(&quot;High Risk
+Driver&quot;);</code>
+    </pre>
+    <pre>
+<code>...</code>
+    </pre> 
+
+    <h4>
+<a name="rules_engine_factory112"></a>Rules engine factory
+    </h4>
+ 
+
+    <p>
+Rules engine factory provides method that returns runtime context only
+when your interface
+extends <em>IRulesRuntimeContextProvider</em> interface.
+    </p>
+ 
+    <pre>
+<code>public interface ITestI extends IRulesRuntimeContextProvider {</code>
+    </pre>
+    <pre>
+<code>DoubleValue driverRiskScoreOverloadTest(String driverRisk);</code>
+    </pre>
+    <pre>
+<code>}</code>
+    </pre> 
+
+    <p>
+The following code spippet demonstrates how can be used rules runtime
+context and his variables in
+application.
+    </p>
+ 
+    <pre>
+<code>...</code>
+    </pre>
+    <pre>
+<code>File xlsFile = new File(&quot;RulesContextTest.xls&quot;);</code>
+    </pre>
+    <pre>
+<code>EngineFactory engineFactory = new RuleEngineFactory(xlsFile,
+ITestI.class);</code>
+    </pre>
+    <pre>
+<code>ITestI instance = engineFactory.newInstance();</code>
+    </pre>
+    <pre>
+<code></code>
+    </pre>
+    <pre>
+<code>IRulesRuntimeContext context = instance.getRuntimeContext();</code>
+    </pre>
+    <pre>
+<code></code>
+    </pre>
+    <pre>
+<code>Calendar calendar = Calendar.getInstance();</code>
+    </pre>
+    <pre>
+<code>calendar.set(2003, 5, 15);</code>
+    </pre>
+    <pre>
+<code>context.setCurrentDate(calendar.getTime());</code>
+    </pre>
+    <pre>
+<code></code>
+    </pre>
+    <pre>
+<code>DoubleValue res1 = instance.driverRiskScoreOverloadTest(&quot;High Risk
+Driver&quot;);</code>
+    </pre>
+    <pre>
+<code>...</code>
+    </pre> <br clear="all" />
+  </body>
+</html>

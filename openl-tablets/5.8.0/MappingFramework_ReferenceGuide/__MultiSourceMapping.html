@@ -1,0 +1,316 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Multi source mapping
+    </title>
+
+    <script>
+var file_name="__MultiSourceMapping.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="multi_source_mapping26"></a>Multi source mapping
+    </h2>
+ 
+
+    <p class="MsoNormal">
+Multi source mapping is useful when data calculation is required using
+several sources of input
+data.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Custom converter should be provided for this type of field mapping. 
+    </p>
+  
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="6" valign="top" width="494">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>class</b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>class</b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="81">
+ 
+
+            <p class="MsoNormal">
+<b>oneWay</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="150">
+ 
+
+            <p class="MsoNormal">
+<b>convertMethodAB</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b> A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b> B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="81">
+ 
+
+            <p class="MsoNormal">
+<b>Is one way?</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="150">
+ 
+
+            <p class="MsoNormal">
+<b>Convert method (a into b)</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap rowspan="3" valign="top" width="68">
+ 
+
+            <p class="MsoNormal">
+Source1
+            </p>
+ 
+          </td> 
+          <td nowrap rowspan="3" valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Dest
+            </p>
+ &nbsp; 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+field1
+            </p>
+ 
+          </td> 
+          <td nowrap rowspan="3" valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td rowspan="3" valign="top" width="81">
+ 
+
+            <p class="MsoNormal">
+true
+            </p>
+ 
+          </td> 
+          <td rowspan="3" valign="top" width="150">
+ 
+
+            <p class="MsoNormal">
+multiSourceFieldConverter
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+field2
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+field3
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">17</span><span class="SubtleEmphasis">. Multi source mapping definition</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+An array of source field values is used as a value for convert method
+first parameter. The second one is existing destination
+value.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="346">
+ 
+
+            <p align="center" class="MsoNormal">
+Method Object multiSourceFieldConverter(Object[] src, Object dest)
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="346">
+ &nbsp; 
+
+            <p align="left" class="MsoNormal">
+String[] result = <b>new</b> String[src.length];
+            </p>
+ &nbsp; 
+
+            <p align="left" class="MsoNormal">
+<b>for</b> (<b>int</b>i = 0; i&lt; src.length; i++) {
+            </p>
+ 
+
+            <p align="left" class="MsoNormal">
+<b>if</b> (src[i] != <b>null</b>) {
+            </p>
+ 
+
+            <p align="left" class="MsoNormal">
+result[i] = src[i].toString();
+            </p>
+ 
+
+            <p align="left" class="MsoNormal">
+}
+            </p>
+ 
+
+            <p align="left" class="MsoNormal">
+}
+            </p>
+ &nbsp; 
+
+            <p class="MsoNormal">
+<b>return</b> result;
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">18</span><span class="SubtleEmphasis">. Custom converter for multi source mapping</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Multi source mapping is <b>always </b>one-way mapping. It should be ignored during reverse mapping.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

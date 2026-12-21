@@ -1,0 +1,370 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Mapping parameters
+    </title>
+
+    <script>
+var file_name="__MappingParameters.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="mapping_parameters42"></a>Mapping parameters
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Mapping flow can be changed by user at runtime using mapping parameters.
+Mapping parameters can be used by custom converters and field mapping
+conditions.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="5" nowrap valign="top" width="400">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>convertMethodABId</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>Convert method (a into b)</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+convertMethodId
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">35</span><span class="SubtleEmphasis">. Convert method definition by converter ID</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+In case of using mapping parameters you should to provide implementation
+of
+<span class="Style1Char">org.dozer.BaseMappingParamsAwareCustomConverter </span>class. The <span class="Style1Char">BaseMappingParamsAwareCustomConverter</span> defines extended <b>convert</b> method which should be implemented by user. The following example shows
+how can be used mapping
+parameters:<span class="Style1Char"></span>
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Map&lt;String, CustomConverter&gt; converters = 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>new</b> HashMap&lt;String, CustomConverter&gt;();
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+converters.put(&quot;convertMethodId&quot;, <b>new </b>BaseMappingParamsAwareCustomConverter(){
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+<b>public</b> Object convert(MappingParameters params, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Object existingDestinationFieldValue,
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Object sourceFieldValue, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; destinationClass, 
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Class&lt;?&gt; sourceClass) {
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+<b>return</b> params.get(&quot;value&quot;);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+}
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+});
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+File source = <b>new</b> File(&quot;mapping.xlsx&quot;);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Mapper mapper = RulesBeanMapperFactory.<i>createMapperInstance</i>(source, converters, <b>null</b>);
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+MappingContext context = <b>new</b> MappingContext();
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+MappingParameters params = <b>new</b> MappingParameters();
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+params.put(&quot;value&quot;, &quot;value1&quot;);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+context.setParams(params);
+    </p>
+  
+
+    <p class="MsoNormal">
+Destinationdest<b> = mapper.map(</b>source<b>, </b>Destination<b>.</b>class<b>, context);</b>
+    </p>
+ 
+
+    <p class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p class="MsoNormal">
+In case of using OpenL mehod as a custom converter or java static class
+you should extend method signature with
+<span class="Style1Char">org.dozer.MappingParameters</span> formal parameter, for example:<span class="Style1Char"></span>
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="428">
+ 
+
+            <p align="center" class="MsoNormal">
+Method Object convertMethod(MappingParameters params, Object src, Object
+dest)
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td valign="top" width="428">
+ &nbsp; 
+
+            <p class="MsoNormal">
+<b>return</b><b></b>params.get(&#147;value&#148;);
+            </p>
+ 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">36</span><span class="SubtleEmphasis">. Custom converter which uses mapping parameters</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Mapping processor uses the following rules to find appropriate OpenL
+method or java static method if you are using it as a convert
+method:
+    </p>
+ 
+
+    <p class="ListParagraph">
+If mapping parameters are defined by user mapping processor tries to
+find convert method with extended signature. If method is found mapper
+will invoke it else mapper tries to find method with usual
+signature;
+    </p>
+ 
+
+    <p class="ListParagraph">
+If mapping parameters are not defined by user mapping processor tries to
+find convert method with usual
+signature.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Mapping processor uses the same approach for field mapping conditions.
+In case of using mapping parameters for field mapping conditions you
+should provide implementation of
+<span class="Style1Char">org.dozer.BaseMappingParamsAwareFieldMappingCondition</span> class as a condition method.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Also mapping framework provides <span class="Style1Char">org.dozer.factory.BaseMappingParamsAwareBeanFactory </span>class which uses mapping parameters to create bean instances.
+    </p>
+ <br clear="all" />
+  </body>
+</html>

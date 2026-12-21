@@ -1,0 +1,65 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Simplifying Expressions by Using &quot;Unique in Scope&quot; concept
+    </title>
+
+    <script>
+var file_name="__SimplifyingExpressionsByUsingUniqueInScopeConcept.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h2>
+<a name="simplifying_expressions_by_using_unique_in_scope_concept83"></a>Simplifying Expressions by Using &quot;Unique in Scope&quot; concept
+    </h2>
+ 
+
+    <p class="MsoNormal">
+Humans differ from computers, in particular, by their ability to
+understand the scope of the language expression. For example, if we
+discuss an insurance policy and mention &quot;the effective date&quot;
+we don&#39;t have to say every time the fully qualifying expression
+&quot;the effective date of the policy&quot;, because the context of the
+effective date is clearly understood. On another hand, if we discuss two
+policies, for example, the old and the new ones, we have to say
+&quot;the effective date of the new policy&quot; vs. &quot;the effective
+date of the old policy&quot;. This is necessary, because there are 2
+different policies in the context of the conversation.
+
+    </p>
+ 
+
+    <p>
+Similarly, when humans write so called &quot;business documents&quot; -
+files that serve as a reference point to a rule developer, they also
+often use an &quot;implied context&quot; in mind. Therefore they often
+use in documentation business terms such as Effective Date, Driver,
+Account etc. with implied scope in mind. The &quot;scope
+resolution&quot; is left to a so-called Rules Engineer, who has to do it
+by manually analyzing BOM and setting appropriate paths from the root
+objects.
+
+    </p>
+ 
+
+    <p>
+OpenL BEX tries to close this semantic gap or at least make it a bit
+narrower by letting use &quot;unique in scope&quot; attributes. For
+example, if there is only one policy in the scope, user can write just
+&quot;effective date&quot; instead of &quot;effective date of the
+policy&quot;. OpenL BEX will automatically determine the uniqueness of
+the attribute and either produce a correct path, or will emit error
+message in case of an ambiguous statement. The level of the resolution
+can be modified programmatically and by default equals to 1.
+
+    </p>
+ <br clear="all" />
+  </body>
+</html>

@@ -1,0 +1,334 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Mapping ID
+    </title>
+
+    <script>
+var file_name="__MappingID.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="mapping_id43"></a>Mapping ID
+    </h3>
+ 
+
+    <p class="MsoNormal">
+Also mapping flow can be changed by user using mapping ID value.
+    </p>
+ 
+
+    <div align="center">
+ 
+
+      <table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable">
+ 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td colspan="6" valign="top" width="545">
+ 
+
+            <p align="center" class="MsoNormal">
+<b>Data</b><b></b><b>Mapping mappings</b><b></b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>classA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>classB</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>fieldA</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>fieldB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>convertMethodAB</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>mapId</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+<b>C</b><b>lass</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>A</b>
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+<b>F</b><b>ield</b><b></b><b>B</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>Convert method (a into b)</b>
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+<b>Mapping ID</b>
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+convertMethod
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ 
+
+            <p class="MsoNormal">
+mappingID
+            </p>
+ 
+          </td> 
+        </tr> 
+        <tr bgcolor="#E6E6E6" bordercolor="#ffffff">
+ 
+          <td nowrap valign="top" width="59">
+ 
+
+            <p class="MsoNormal">
+Source 
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="74">
+ 
+
+            <p class="MsoNormal">
+Destination
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="58">
+ 
+
+            <p class="MsoNormal">
+srcField
+            </p>
+ 
+          </td> 
+          <td nowrap valign="top" width="64">
+ 
+
+            <p class="MsoNormal">
+destField
+            </p>
+ 
+          </td> 
+          <td valign="top" width="145">
+ &nbsp; 
+          </td> 
+          <td valign="top" width="145">
+ &nbsp; 
+          </td> 
+        </tr> 
+      </table>
+ 
+    </div>
+ 
+
+    <p align="center" class="MsoNormal">
+<span class="SubtleEmphasis">Table </span><span class="SubtleEmphasis">37</span><span class="SubtleEmphasis">. Field mapping definitions with mapId parameter</span>
+    </p>
+ 
+
+    <p class="MsoNormal">
+Now user can direct which of field mapping will be used by mapping
+processor. In general case mapping processor will use the second
+definition to map. If required to use the first mapping definition user
+should set
+<span class="Style1Char">&#147;mappingID&#148;</span> value to <b>mapId</b> property of mapping context:
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+MappingContext context = new MappingContext();
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+context.setMapId(&quot;mappingID&quot;);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+Destination dest = mapper.map(source, Destination.class, context);
+    </p>
+ 
+
+    <p align="left" class="MsoNormal">
+&#133;
+    </p>
+  
+
+    <p align="left" class="MsoNormal">
+Mapping processor uses the following rules to define which of field
+mappings will be
+used:
+    </p>
+ 
+
+    <p class="ListParagraph">
+if mapping id is not specified for context get field mapping definitions
+which don&#146;t have
+<b>mapId</b> value (general set of field mappings);
+    </p>
+ 
+
+    <p class="ListParagraph">
+if mapping id is specified for context:
+    </p>
+ 
+
+    <p class="ListParagraph">
+a)get field mapping definitions which have the same <b>mapId</b> value as provided mapping id;
+    </p>
+ 
+
+    <p class="ListParagraph">
+b)get field mapping definitions which don&#146;t have <b>mapId</b> value and which don&#146;t define the same field mapping as already
+selected with defined
+<b>mapId</b> value.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Field mapping definitions which are not selected will not be processed
+at
+runtime.
+    </p>
+ 
+
+    <p class="MsoNormal">
+Generally speaking, mapping id defines which field mapping definitions
+will be used by mapping processor and mapping parameters define how will
+be processed appropriate field
+mappings.
+    </p>
+ <br clear="all" />  
+
+    <p align="left" class="MsoNormal">
+<b></b>
+    </p>
+ <br clear="all" />
+  </body>
+</html>

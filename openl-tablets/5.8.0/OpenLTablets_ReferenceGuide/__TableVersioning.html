@@ -1,0 +1,101 @@
+
+<html>
+
+  <head>
+    <link href="Exigenstyle.css" rel="stylesheet" type="text/css" />
+
+    <title>
+Table Versioning
+    </title>
+
+    <script>
+var file_name="__TableVersioning.html"
+    </script>
+
+  </head>
+
+  <body>
+
+    <h3>
+<a name="table_versioning24"></a><a name="_Table_Versioning"></a>Table Versioning
+    </h3>
+ 
+
+    <p class="MsoBodyText">
+Rules can be versioned in 2 different ways using Table properties. The
+most useful versioning is using Business Dimension
+properties.
+    </p>
+ 
+
+    <h4>
+<a name="business_dimension_properties25"></a>Business Dimension Properties
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+OpenL rules can be versioned using Table properties. For all rules table
+types (Rules, Spreadsheet, TBasic, Method, ColumnMatch, SimpleRules and
+SimpleLookup) properties in category &#147;Business Dimension&#148; are
+used to version rules by property values. If there is any rules which
+should differ depending on the date or state (for example), it can be
+duplicated and for each table different property values should be set.
+OpenL Tablets Engine will choose appropriate rule during execution by runtime context
+values.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+Rules versioned by Business Dimension properties can be of different
+table
+types.
+    </p>
+ 
+
+    <p class="MsoBodyText">
+OpenL Tablets Engine runs validation to check gaps and overlaps of properties values
+for versioned
+rules.
+    </p>
+ 
+
+    <h4>
+<a name="active_table26"></a>Active Table
+    </h4>
+ 
+
+    <p class="MsoBodyText">
+Table versioning enables the storage of the previous versions of the
+same table for WHAT-IF analysis of the rule in the same rules file. The
+active table versioning mechanism is based on two properties
+&#147;version&#148; and &#147;active&#148;. The &#147;version&#148;
+property should be different for each table and only one of them can
+have
+<b>true</b> as value for the &#147;active&#148; property. 
+    </p>
+ 
+
+    <p class="MsoBodyText">
+All table versions should have the same identity that is exactly the
+same signature and dimensional properties values. Also table types
+should be the same.
+
+    </p>
+ 
+
+    <p class="MsoBodyText">
+An example of an inactive table version follows:
+    </p>
+ 
+
+    <div>
+<img border="0" hspace="1" src="images/SMPUserimage012.gif" />
+    </div>
+ 
+
+    <p class="caption">
+Figure 5: An inactive table version
+    </p>
+ <br clear="all" />
+  </body>
+</html>
